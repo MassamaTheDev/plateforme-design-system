@@ -1,0 +1,3878 @@
+{
+ "Badge": [
+  {
+   "name": "Badge",
+   "description": "Étiquette courte, non cliquable.",
+   "props": [
+    {
+     "name": "variant",
+     "type": "\"new\" | \"promo-pink\" | \"promo-orange\" | \"promo-red\" | \"in-stock\" | \"limited-stock\" | \"low-stock\" | \"sold-out\" | \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\" | \"draft\"",
+     "required": false,
+     "defaultValue": "new",
+     "description": "Sens du badge : nouveauté, promotion, stock ou statut de commande."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte. Par défaut : le libellé prévu dans Figma pour cette variante."
+    }
+   ]
+  }
+ ],
+ "Breadcrumb": [
+  {
+   "name": "Breadcrumb",
+   "description": "Fil d'Ariane. Sur mobile, seul le retour vers le niveau parent reste visible.",
+   "props": [
+    {
+     "name": "items",
+     "type": "BreadcrumbItem[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Du plus général au plus précis. Le dernier est la page en cours."
+    }
+   ]
+  }
+ ],
+ "Button": [
+  {
+   "name": "Button",
+   "description": "Bouton d'action.",
+   "props": [
+    {
+     "name": "variant",
+     "type": "\"primary\" | \"secondary\" | \"secondary-alt\" | \"mono\"",
+     "required": false,
+     "defaultValue": "primary",
+     "description": "Niveau d'importance. Un seul « primary » par écran."
+    },
+    {
+     "name": "size",
+     "type": "\"xs\" | \"l\" | \"xl\"",
+     "required": false,
+     "defaultValue": "l",
+     "description": "xs : 36 px, l : 50 px, xl : 64 px de haut."
+    },
+    {
+     "name": "fullWidth",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Occupe toute la largeur disponible."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Transforme le bouton en lien : même apparence, balise <a>."
+    },
+    {
+     "name": "loading",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": "false",
+     "description": "Remplace le texte par un indicateur d'attente et bloque le clic."
+    },
+    {
+     "name": "leadingIcon",
+     "type": "IconName",
+     "required": false,
+     "defaultValue": null,
+     "description": "Icône avant le texte."
+    },
+    {
+     "name": "trailingIcon",
+     "type": "IconName",
+     "required": false,
+     "defaultValue": null,
+     "description": "Icône après le texte."
+    }
+   ]
+  }
+ ],
+ "Checkbox": [
+  {
+   "name": "Checkbox",
+   "description": "Case à cocher.",
+   "props": [
+    {
+     "name": "label",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte à côté de la case. Sans lui, fournir aria-label."
+    },
+    {
+     "name": "error",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour rouge. Le message d'erreur est porté par le groupe ou le formulaire."
+    }
+   ]
+  }
+ ],
+ "CommentButton": [
+  {
+   "name": "CommentButton",
+   "description": "Bouton d'envoi de commentaire : la barre rose se remplit, puis le texte change.",
+   "props": [
+    {
+     "name": "status",
+     "type": "\"done\" | \"idle\" | \"sending\"",
+     "required": false,
+     "defaultValue": "idle",
+     "description": "Étape de l'envoi. Le composant parent la fait avancer."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Commenter",
+     "description": "Texte au repos."
+    },
+    {
+     "name": "doneLabel",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Envoyé",
+     "description": "Texte une fois l'envoi terminé."
+    }
+   ]
+  }
+ ],
+ "FavoriteButton": [
+  {
+   "name": "FavoriteButton",
+   "description": "Cœur pour ajouter ou retirer un favori.",
+   "props": [
+    {
+     "name": "active",
+     "type": "boolean",
+     "required": true,
+     "defaultValue": null,
+     "description": "Le produit est-il dans les favoris ?"
+    },
+    {
+     "name": "placement",
+     "type": "\"inline\" | \"on-image\"",
+     "required": false,
+     "defaultValue": "on-image",
+     "description": "« on-image » : ombre légère sur une photo. « inline » : contour, sur un fond uni."
+    },
+    {
+     "name": "productName",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nom du produit, pour un intitulé précis à la lecture d'écran."
+    }
+   ]
+  }
+ ],
+ "Icon": [
+  {
+   "name": "Icon",
+   "description": "Pictogramme SVG. Il prend la couleur du texte qui l'entoure.",
+   "props": [
+    {
+     "name": "name",
+     "type": "IconName",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom du pictogramme (liste complète dans la page Icônes)."
+    },
+    {
+     "name": "size",
+     "type": "number",
+     "required": false,
+     "defaultValue": "24",
+     "description": "Taille en pixels."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte lu par les lecteurs d'écran. Sans texte, l'icône est décorative et ignorée."
+    }
+   ]
+  }
+ ],
+ "Image": [
+  {
+   "name": "Image",
+   "description": "Image au bon format, avec fond d'attente. Sans src, seul le fond d'attente s'affiche.",
+   "props": [
+    {
+     "name": "ratio",
+     "type": "\"1:1\" | \"4:3\" | \"16:9\"",
+     "required": false,
+     "defaultValue": "1:1",
+     "description": "Proportions du cadre. L'image est recadrée pour le remplir."
+    },
+    {
+     "name": "caption",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Légende sous l'image."
+    },
+    {
+     "name": "eager",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Charge l'image tout de suite. À réserver à l'image principale, en haut de page."
+    }
+   ]
+  }
+ ],
+ "IndicatorDot": [
+  {
+   "name": "IndicatorDot",
+   "description": "Point de notification, posé sur une icône. Décoratif : le sens est donné par le texte de l'icône.",
+   "props": [
+    {
+     "name": "active",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": "false",
+     "description": "Actif : rose franc, 16 px. Inactif : rose clair, 12 px."
+    }
+   ]
+  }
+ ],
+ "Loader": [
+  {
+   "name": "Loader",
+   "description": "Indicateur d'attente.",
+   "props": [
+    {
+     "name": "type",
+     "type": "\"arc\" | \"pill\"",
+     "required": false,
+     "defaultValue": "arc",
+     "description": "« arc » : attente de page. « pill » : attente dans un bouton ou une petite zone."
+    },
+    {
+     "name": "size",
+     "type": "number",
+     "required": false,
+     "defaultValue": "48",
+     "description": "Taille en pixels."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Chargement",
+     "description": "Texte lu par les lecteurs d'écran. Une chaîne vide le rend décoratif."
+    }
+   ]
+  }
+ ],
+ "Logo": [
+  {
+   "name": "Logo",
+   "description": "Logo Pauglam.",
+   "props": [
+    {
+     "name": "type",
+     "type": "\"primary\" | \"secondary\" | \"wordmark\" | \"mark\"",
+     "required": false,
+     "defaultValue": "primary",
+     "description": "primary : logo complet. secondary : deux lignes. wordmark : une ligne. mark : la mascotte."
+    },
+    {
+     "name": "tone",
+     "type": "\"default\" | \"white\" | \"pink\"",
+     "required": false,
+     "defaultValue": "default",
+     "description": "Les tons white et pink n'existent que pour secondary et wordmark."
+    },
+    {
+     "name": "height",
+     "type": "number",
+     "required": false,
+     "defaultValue": "56",
+     "description": "Hauteur en pixels. La largeur suit."
+    },
+    {
+     "name": "alt",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Pauglam",
+     "description": "Texte alternatif. Vide si un texte voisin nomme déjà la marque."
+    }
+   ]
+  }
+ ],
+ "Mascot": [
+  {
+   "name": "Mascot",
+   "description": "Mascotte Pauglam. Décorative : le texte à côté doit suffire à comprendre.",
+   "props": [
+    {
+     "name": "expression",
+     "type": "\"neutre\" | \"content\" | \"cool\" | \"emerveillee\" | \"hilare\" | \"amoureuse\" | \"bisou\" | \"sereine\" | \"dodo\" | \"blasee\" | \"impassible\" | \"ko\" | \"genee\" | \"paniquee\" | \"enervee\" | \"triste\" | \"suppliante\" | \"en-larmes\"",
+     "required": false,
+     "defaultValue": "neutre",
+     "description": "Une expression par moment du parcours : bisou pour un merci, ko pour une erreur..."
+    },
+    {
+     "name": "size",
+     "type": "number",
+     "required": false,
+     "defaultValue": "96",
+     "description": "Largeur en pixels."
+    }
+   ]
+  }
+ ],
+ "NavItem": [
+  {
+   "name": "NavItem",
+   "description": "Entrée de menu. Avec href : un lien. Sans href : un bouton.",
+   "props": [
+    {
+     "name": "current",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Page en cours : texte rose foncé et aria-current."
+    }
+   ]
+  }
+ ],
+ "Pagination": [
+  {
+   "name": "Pagination",
+   "description": "Navigation entre pages de résultats. Cinq numéros au plus autour de la page en cours.",
+   "props": [
+    {
+     "name": "page",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page affichée, à partir de 1."
+    },
+    {
+     "name": "pageCount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre total de pages."
+    },
+    {
+     "name": "onChange",
+     "type": "(page: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le numéro de la page demandée."
+    }
+   ]
+  },
+  {
+   "name": "LoadMoreButton",
+   "description": "Alternative à la pagination : ajoute les résultats à la suite.",
+   "props": []
+  }
+ ],
+ "PaymentMethod": [
+  {
+   "name": "PaymentMethod",
+   "description": "Logo d'un moyen de paiement, 72 x 40 px.",
+   "props": [
+    {
+     "name": "provider",
+     "type": "\"apple-pay\" | \"google-pay\" | \"paypal\" | \"visa\" | \"mastercard\" | \"klarna\" | \"stripe\" | \"amex\" | \"amazon-pay\" | \"bitcoin-cash\" | \"jcb\" | \"unionpay\" | \"venmo\"",
+     "required": true,
+     "defaultValue": null,
+     "description": "Moyen de paiement."
+    }
+   ]
+  }
+ ],
+ "Price": [
+  {
+   "name": "Price",
+   "description": "Prix au format français.",
+   "props": [
+    {
+     "name": "amount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Montant en euros."
+    },
+    {
+     "name": "type",
+     "type": "\"price\" | \"struck\" | \"promo\" | \"from\" | \"total\"",
+     "required": false,
+     "defaultValue": "price",
+     "description": "price : simple. struck : barré. promo : avec ancien prix. from : « à partir de ». total : « Total »."
+    },
+    {
+     "name": "oldAmount",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ancien prix, pour le type « promo »."
+    },
+    {
+     "name": "size",
+     "type": "\"md\" | \"lg\"",
+     "required": false,
+     "defaultValue": "md",
+     "description": "md : texte courant. lg : grand prix d'une fiche produit."
+    }
+   ]
+  }
+ ],
+ "QuantityInput": [
+  {
+   "name": "QuantityInput",
+   "description": "Sélecteur de quantité. Le bouton qui atteint sa borne s'éteint.",
+   "props": [
+    {
+     "name": "value",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Quantité actuelle."
+    },
+    {
+     "name": "onChange",
+     "type": "(value: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle quantité."
+    },
+    {
+     "name": "min",
+     "type": "number",
+     "required": false,
+     "defaultValue": "0",
+     "description": "Quantité minimale."
+    },
+    {
+     "name": "max",
+     "type": "number",
+     "required": false,
+     "defaultValue": "99",
+     "description": "Quantité maximale."
+    },
+    {
+     "name": "productName",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nom du produit, pour un intitulé précis à la lecture d'écran."
+    }
+   ]
+  }
+ ],
+ "Radio": [
+  {
+   "name": "Radio",
+   "description": "Bouton radio : un seul choix parmi les boutons qui partagent le même « name ».",
+   "props": [
+    {
+     "name": "label",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte à côté du bouton. Sans lui, fournir aria-label."
+    },
+    {
+     "name": "error",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour rouge."
+    }
+   ]
+  }
+ ],
+ "Range": [
+  {
+   "name": "Range",
+   "description": "Curseur à une valeur. La bulle s'affiche pendant le glissement et au focus clavier.",
+   "props": [
+    {
+     "name": "value",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Valeur actuelle."
+    },
+    {
+     "name": "onChange",
+     "type": "(value: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle valeur."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Intitulé lu par les lecteurs d'écran."
+    },
+    {
+     "name": "marks",
+     "type": "string[]",
+     "required": false,
+     "defaultValue": null,
+     "description": "Repères affichés sous la piste, répartis à distance égale."
+    },
+    {
+     "name": "format",
+     "type": "((value: number) => string)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Met en forme la valeur dans la bulle et à la lecture d'écran."
+    }
+   ]
+  }
+ ],
+ "Rating": [
+  {
+   "name": "Rating",
+   "description": "Note en étoiles, en lecture seule.",
+   "props": [
+    {
+     "name": "value",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Note de 0 à 5, arrondie à la demi-étoile."
+    },
+    {
+     "name": "count",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nombre d'avis, affiché entre parenthèses."
+    }
+   ]
+  },
+  {
+   "name": "Star",
+   "description": "Une étoile : contour Night Blue, remplissage Orange Soft.",
+   "props": [
+    {
+     "name": "fill",
+     "type": "\"empty\" | \"half\" | \"full\"",
+     "required": false,
+     "defaultValue": "empty",
+     "description": "Remplissage de l'étoile."
+    }
+   ]
+  }
+ ],
+ "Stepper": [
+  {
+   "name": "Stepper",
+   "description": "Progression d'un parcours. Sur mobile, elle se résume à « Étape 2 sur 3 ».",
+   "props": [
+    {
+     "name": "steps",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Noms des étapes, dans l'ordre."
+    },
+    {
+     "name": "current",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Étape en cours, à partir de 1."
+    }
+   ]
+  },
+  {
+   "name": "StepDot",
+   "description": "Pastille d'étape : faite, en cours ou à venir.",
+   "props": [
+    {
+     "name": "number",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Numéro de l'étape."
+    },
+    {
+     "name": "status",
+     "type": "\"done\" | \"current\" | \"upcoming\"",
+     "required": false,
+     "defaultValue": "upcoming",
+     "description": "Faite, en cours ou à venir."
+    }
+   ]
+  }
+ ],
+ "Switch": [
+  {
+   "name": "Switch",
+   "description": "Interrupteur : effet immédiat, sans bouton de validation.",
+   "props": [
+    {
+     "name": "label",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte à côté de l'interrupteur. Sans lui, fournir aria-label."
+    }
+   ]
+  }
+ ],
+ "TagFilter": [
+  {
+   "name": "TagFilter",
+   "description": "Pastille de filtre à activer ou désactiver.",
+   "props": [
+    {
+     "name": "active",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": "false",
+     "description": "Le filtre est-il appliqué ?"
+    }
+   ]
+  }
+ ],
+ "TextLink": [
+  {
+   "name": "TextLink",
+   "description": "Lien dans un texte ou en bout de section. Toujours souligné.",
+   "props": []
+  }
+ ],
+ "AccordionItem": [
+  {
+   "name": "AccordionItem",
+   "description": "Question et réponse dépliable. Repose sur la balise native <details> : aucun état React.",
+   "props": [
+    {
+     "name": "question",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ligne toujours visible."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Réponse dépliée."
+    },
+    {
+     "name": "look",
+     "type": "\"lines\" | \"text\" | \"bars\"",
+     "required": false,
+     "defaultValue": "lines",
+     "description": "lines : filet dessous. text : titre seul. bars : carte bordée."
+    },
+    {
+     "name": "defaultOpen",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ouvert au chargement."
+    },
+    {
+     "name": "group",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nom commun à plusieurs éléments : en ouvrir un ferme les autres."
+    }
+   ]
+  }
+ ],
+ "AddressCard": [
+  {
+   "name": "AddressCard",
+   "description": "Adresse enregistrée.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prénom et nom."
+    },
+    {
+     "name": "street",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Numéro et rue."
+    },
+    {
+     "name": "city",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Code postal et ville."
+    },
+    {
+     "name": "country",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Pays."
+    },
+    {
+     "name": "onEdit",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur « Modifier »."
+    },
+    {
+     "name": "onDelete",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur « Supprimer »."
+    },
+    {
+     "name": "phone",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Numéro de téléphone."
+    },
+    {
+     "name": "isDefault",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Adresse par défaut : contour rose et badge."
+    }
+   ]
+  },
+  {
+   "name": "AddAddressCard",
+   "description": "Carte vide pour ajouter une adresse.",
+   "props": [
+    {
+     "name": "onClick",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur la carte."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Ajouter une adresse",
+     "description": "Texte de la carte."
+    }
+   ]
+  }
+ ],
+ "ArticleCard": [
+  {
+   "name": "ArticleCard",
+   "description": "Article de blog. Toute la carte est cliquable.",
+   "props": [
+    {
+     "name": "category",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Rubrique de l'article."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "excerpt",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Résumé en une ou deux lignes."
+    },
+    {
+     "name": "readingTime",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Temps de lecture, par exemple « 4 min de lecture »."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page de destination."
+    },
+    {
+     "name": "layout",
+     "type": "\"large\" | \"list\"",
+     "required": false,
+     "defaultValue": "large",
+     "description": "large : image au-dessus. list : image à gauche sur desktop."
+    }
+   ]
+  }
+ ],
+ "Bullet": [
+  {
+   "name": "Bullet",
+   "description": "Ligne d'une liste à puces. À placer dans un <ul> (voir Bullets).",
+   "props": [
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte de la ligne."
+    },
+    {
+     "name": "marker",
+     "type": "\"dot\" | \"check\" | \"icon\"",
+     "required": false,
+     "defaultValue": "dot",
+     "description": "dot : point. check : coche. icon : pictogramme au choix."
+    },
+    {
+     "name": "icon",
+     "type": "IconName",
+     "required": false,
+     "defaultValue": "heart",
+     "description": "Pictogramme pour marker=\"icon\"."
+    }
+   ]
+  }
+ ],
+ "BundleCard": [
+  {
+   "name": "BundleCard",
+   "description": "Carte coffret.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Contenu du coffret."
+    },
+    {
+     "name": "images",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Trois photos au plus, présentées en cercles."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix du coffret en euros."
+    },
+    {
+     "name": "onAction",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur le bouton de la carte."
+    },
+    {
+     "name": "oldPrice",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Prix des articles séparés. Ignoré pour un coffret à composer."
+    },
+    {
+     "name": "type",
+     "type": "\"gift-set\" | \"custom\"",
+     "required": false,
+     "defaultValue": "gift-set",
+     "description": "gift-set : coffret prêt. custom : à composer, prix « à partir de »."
+    },
+    {
+     "name": "badge",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte du badge."
+    }
+   ]
+  }
+ ],
+ "CartItem": [
+  {
+   "name": "CartItem",
+   "description": "Ligne du panier.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom affiché."
+    },
+    {
+     "name": "info",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Format, parfum..."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix de la ligne en euros."
+    },
+    {
+     "name": "quantity",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Quantité dans le panier."
+    },
+    {
+     "name": "maxQuantity",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Quantité maximale autorisée."
+    },
+    {
+     "name": "state",
+     "type": "\"default\" | \"out-of-stock\" | \"gift\"",
+     "required": false,
+     "defaultValue": "default",
+     "description": "default : modifiable. out-of-stock : rupture. gift : cadeau offert, quantité fixe."
+    },
+    {
+     "name": "onQuantityChange",
+     "type": "((quantity: number) => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle quantité."
+    },
+    {
+     "name": "onRemove",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Suppression de l'élément."
+    },
+    {
+     "name": "onNotify",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Demande d'alerte de retour en stock."
+    },
+    {
+     "name": "compact",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Garde la disposition mobile sur desktop (mini-panier)."
+    }
+   ]
+  }
+ ],
+ "CategoryCard": [
+  {
+   "name": "CategoryCard",
+   "description": "Accès à une catégorie du catalogue.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "count",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre de produits."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page de destination."
+    },
+    {
+     "name": "size",
+     "type": "\"large\" | \"small\"",
+     "required": false,
+     "defaultValue": "large",
+     "description": "Grande ou petite vignette."
+    }
+   ]
+  }
+ ],
+ "ChoiceGroup": [
+  {
+   "name": "ChoiceGroup",
+   "description": "Groupe de choix : mode de livraison (radio) ou filtres (checkbox).",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Question ou titre du groupe."
+    },
+    {
+     "name": "options",
+     "type": "Choice[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Choix proposés, avec un prix facultatif."
+    },
+    {
+     "name": "type",
+     "type": "\"radio\" | \"checkbox\"",
+     "required": true,
+     "defaultValue": null,
+     "description": "radio : un seul choix, en cartes. checkbox : plusieurs choix."
+    },
+    {
+     "name": "value",
+     "type": "string | string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Choix actuel : un texte, ou une liste si plusieurs choix sont possibles."
+    },
+    {
+     "name": "onChange",
+     "type": "((value: string) => void) | ((value: string[]) => void)",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le nouveau choix."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur sous le groupe."
+    }
+   ]
+  }
+ ],
+ "CtaActions": [
+  {
+   "name": "CtaActions",
+   "description": "Un ou deux boutons d'appel à l'action.",
+   "props": [
+    {
+     "name": "actions",
+     "type": "Action[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ou deux actions, la principale en premier."
+    },
+    {
+     "name": "layout",
+     "type": "\"row-start\" | \"row-center\" | \"row-end\" | \"stack\"",
+     "required": false,
+     "defaultValue": "row-start",
+     "description": "Alignement sur desktop. Sur mobile, les boutons s'empilent en pleine largeur."
+    },
+    {
+     "name": "size",
+     "type": "\"xs\" | \"l\" | \"xl\"",
+     "required": false,
+     "defaultValue": "xl",
+     "description": "Taille des boutons (voir Button)."
+    },
+    {
+     "name": "inline",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Garde les boutons côte à côte, même sur mobile."
+    }
+   ]
+  }
+ ],
+ "DealCard": [
+  {
+   "name": "DealCard",
+   "description": "Carte de bon plan ou de vente flash.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page de destination."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix réduit en euros."
+    },
+    {
+     "name": "oldPrice",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ancien prix en euros, affiché barré."
+    },
+    {
+     "name": "discount",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Réduction affichée, par exemple « -30 % »."
+    },
+    {
+     "name": "countdown",
+     "type": "string[]",
+     "required": false,
+     "defaultValue": null,
+     "description": "Temps restant, un élément par pastille. Sa présence fait de l'offre une vente flash."
+    }
+   ]
+  }
+ ],
+ "Dropdown": [
+  {
+   "name": "Dropdown",
+   "description": "Liste déroulante à choix simple ou multiple, avec recherche facultative.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Intitulé du champ. Il se place sur le contour dès que le champ est actif ou rempli."
+    },
+    {
+     "name": "options",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Choix proposés."
+    },
+    {
+     "name": "value",
+     "type": "string | string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Choix actuel : un texte, ou une liste si plusieurs choix sont possibles."
+    },
+    {
+     "name": "onChange",
+     "type": "((value: string) => void) | ((value: string[]) => void)",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le nouveau choix."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur. Sa présence passe le champ en rouge."
+    },
+    {
+     "name": "disabled",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bloque la saisie et estompe le champ."
+    },
+    {
+     "name": "searchable",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche un champ de recherche en tête de liste. Utile au-delà de 8 options."
+    },
+    {
+     "name": "placeholder",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte affiché quand rien n'est choisi et que la liste est ouverte."
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nom du champ envoyé avec le formulaire."
+    },
+    {
+     "name": "multiple",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Autorise plusieurs choix, avec des cases à cocher."
+    }
+   ]
+  }
+ ],
+ "Feature": [
+  {
+   "name": "Feature",
+   "description": "Argument de réassurance : icône, titre et phrase courte.",
+   "props": [
+    {
+     "name": "icon",
+     "type": "IconName",
+     "required": true,
+     "defaultValue": null,
+     "description": "Pictogramme."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte principal."
+    },
+    {
+     "name": "layout",
+     "type": "\"column\" | \"row\"",
+     "required": false,
+     "defaultValue": "column",
+     "description": "column : icône au-dessus. row : icône à gauche, plus petite."
+    }
+   ]
+  }
+ ],
+ "FeaturedProductCard": [
+  {
+   "name": "FeaturedProductCard",
+   "description": "Mise en avant d'un seul produit.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte court sous le titre."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix en euros."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page de destination."
+    },
+    {
+     "name": "onAdd",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ajout au panier."
+    },
+    {
+     "name": "badge",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Texte du badge."
+    },
+    {
+     "name": "rating",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Note de 0 à 5."
+    },
+    {
+     "name": "reviewCount",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nombre d'avis."
+    },
+    {
+     "name": "layout",
+     "type": "\"horizontal\" | \"vertical\"",
+     "required": false,
+     "defaultValue": "horizontal",
+     "description": "horizontal : image à gauche sur desktop. Sur mobile, la carte est toujours verticale."
+    }
+   ]
+  }
+ ],
+ "Field": [
+  {
+   "name": "Field",
+   "description": "Champ de texte sur une ligne. Accepte tous les attributs d'un <input>.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Intitulé du champ. Il se place sur le contour dès que le champ est actif ou rempli."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur. Sa présence passe le champ en rouge."
+    },
+    {
+     "name": "success",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour vert d'eau : valeur vérifiée."
+    },
+    {
+     "name": "disabled",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bloque la saisie et estompe le champ."
+    },
+    {
+     "name": "leadingIcon",
+     "type": "IconName",
+     "required": false,
+     "defaultValue": null,
+     "description": "Icône au début du champ."
+    },
+    {
+     "name": "trailing",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Élément après la saisie : unité, bouton, icône."
+    }
+   ]
+  },
+  {
+   "name": "InputUnit",
+   "description": "Unité affichée à droite d'un champ (€, g, ml).",
+   "props": []
+  }
+ ],
+ "ImageThumb": [
+  {
+   "name": "ImageThumb",
+   "description": "Vignette d'une image envoyée (back-office).",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom du fichier."
+    },
+    {
+     "name": "src",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Adresse de l'image, une fois envoyée."
+    },
+    {
+     "name": "main",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Image principale du produit."
+    },
+    {
+     "name": "progress",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Avancement de l'envoi, de 0 à 100."
+    },
+    {
+     "name": "error",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "L'envoi a échoué."
+    },
+    {
+     "name": "onRemove",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Suppression de l'élément."
+    },
+    {
+     "name": "onRetry",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Clic sur « Réessayer »."
+    }
+   ]
+  }
+ ],
+ "IngredientCard": [
+  {
+   "name": "IngredientCard",
+   "description": "Ingrédient et son bénéfice.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom de l'ingrédient."
+    },
+    {
+     "name": "benefit",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Bénéfice pour la peau."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    }
+   ]
+  }
+ ],
+ "KpiCard": [
+  {
+   "name": "KpiCard",
+   "description": "Chiffre clé du tableau de bord (back-office).",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom de l'indicateur."
+    },
+    {
+     "name": "value",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Valeur déjà mise en forme, par exemple « 12 480 € »."
+    },
+    {
+     "name": "variation",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Évolution, avec sa période de comparaison."
+    },
+    {
+     "name": "trend",
+     "type": "\"up\" | \"down\" | \"neutral\"",
+     "required": false,
+     "defaultValue": "neutral",
+     "description": "Sens de l'évolution : il choisit la flèche et la couleur."
+    }
+   ]
+  }
+ ],
+ "OfferCard": [
+  {
+   "name": "OfferCard",
+   "description": "Bloc promotionnel en couleur.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte court sous le titre."
+    },
+    {
+     "name": "badge",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte du badge."
+    },
+    {
+     "name": "action",
+     "type": "Action",
+     "required": true,
+     "defaultValue": null,
+     "description": "Bouton d'action (libellé, puis href ou onClick)."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Photo ronde. Absente du format small."
+    },
+    {
+     "name": "size",
+     "type": "\"large\" | \"small\" | \"gift-set\"",
+     "required": false,
+     "defaultValue": "large",
+     "description": "large : rose, photo à droite. small : vert d'eau, sans photo. gift-set : orange, photo à gauche."
+    }
+   ]
+  }
+ ],
+ "OrderCard": [
+  {
+   "name": "OrderCard",
+   "description": "Résumé d'une commande dans l'espace client.",
+   "props": [
+    {
+     "name": "number",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Numéro de commande, par exemple « PG-2048 »."
+    },
+    {
+     "name": "date",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Date de la commande."
+    },
+    {
+     "name": "status",
+     "type": "\"shipped\" | \"delivered\" | \"cancelled\" | \"preparing\"",
+     "required": true,
+     "defaultValue": null,
+     "description": "Le statut choisit le badge et l'action proposée."
+    },
+    {
+     "name": "images",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Photos des articles, trois au plus."
+    },
+    {
+     "name": "itemCount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre d'articles."
+    },
+    {
+     "name": "total",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Montant total en euros."
+    },
+    {
+     "name": "onAction",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur le bouton de la carte."
+    }
+   ]
+  }
+ ],
+ "PasswordField": [
+  {
+   "name": "PasswordField",
+   "description": "Mot de passe, avec bouton pour l'afficher et jauge de robustesse.",
+   "props": [
+    {
+     "name": "disabled",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bloque la saisie et estompe le champ."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur. Sa présence passe le champ en rouge."
+    },
+    {
+     "name": "success",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour vert d'eau : valeur vérifiée."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Mot de passe",
+     "description": "Intitulé."
+    },
+    {
+     "name": "helper",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Aide sous le champ."
+    },
+    {
+     "name": "showStrength",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche la jauge de robustesse pendant la saisie. À réserver à la création de compte."
+    }
+   ]
+  }
+ ],
+ "PhoneField": [
+  {
+   "name": "PhoneField",
+   "description": "Numéro de téléphone avec indicatif. L'indicatif est un <select> natif posé sous le texte visible.",
+   "props": [
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur. Sa présence passe le champ en rouge."
+    },
+    {
+     "name": "success",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour vert d'eau : valeur vérifiée."
+    },
+    {
+     "name": "disabled",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bloque la saisie et estompe le champ."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Téléphone",
+     "description": "Intitulé."
+    },
+    {
+     "name": "countries",
+     "type": "{ code: string; name: string; prefix: string; }[]",
+     "required": false,
+     "defaultValue": "[\n  { code: 'FR', name: 'France', prefix: '+33' },\n  { code: 'BE', name: 'Belgique', prefix: '+32' },\n  { code: 'CH', name: 'Suisse', prefix: '+41' },\n  { code: 'LU', name: 'Luxembourg', prefix: '+352' },\n]",
+     "description": "Pays proposés dans l'indicatif."
+    },
+    {
+     "name": "prefixName",
+     "type": "string",
+     "required": false,
+     "defaultValue": "indicatif",
+     "description": "Nom du champ d'indicatif envoyé avec le formulaire."
+    }
+   ]
+  }
+ ],
+ "PriceRange": [
+  {
+   "name": "PriceRange",
+   "description": "Fourchette de prix : deux curseurs et deux champs, toujours synchronisés.",
+   "props": [
+    {
+     "name": "value",
+     "type": "[number, number]",
+     "required": true,
+     "defaultValue": null,
+     "description": "[minimum, maximum] en euros."
+    },
+    {
+     "name": "onChange",
+     "type": "(value: [number, number]) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle fourchette."
+    },
+    {
+     "name": "min",
+     "type": "number",
+     "required": false,
+     "defaultValue": "0",
+     "description": "Borne basse des curseurs."
+    },
+    {
+     "name": "max",
+     "type": "number",
+     "required": false,
+     "defaultValue": "100",
+     "description": "Borne haute des curseurs."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Prix",
+     "description": "Titre du groupe."
+    }
+   ]
+  }
+ ],
+ "ProductCard": [
+  {
+   "name": "ProductCard",
+   "description": "Carte produit du catalogue. Le bouton apparaît au survol et au focus clavier.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom affiché."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte court sous le titre."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix en euros."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "href",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page du produit. Toute la carte est cliquable."
+    },
+    {
+     "name": "oldPrice",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ancien prix : affiche le prix en promotion."
+    },
+    {
+     "name": "rating",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Note de 0 à 5."
+    },
+    {
+     "name": "reviewCount",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Nombre d'avis."
+    },
+    {
+     "name": "badge",
+     "type": "{ variant: \"new\" | \"promo-pink\" | \"promo-orange\" | \"promo-red\" | \"in-stock\" | \"limited-stock\" | \"low-stock\" | \"sold-out\" | \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\" | \"draft\"; label?: string; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Badge en haut à gauche (variante et texte)."
+    },
+    {
+     "name": "soldOut",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Voile la carte et remplace « Ajouter au panier » par « Me prévenir »."
+    },
+    {
+     "name": "favorite",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": "false",
+     "description": "Le produit est-il dans les favoris ?"
+    },
+    {
+     "name": "onFavorite",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ajout ou retrait des favoris."
+    },
+    {
+     "name": "onAdd",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ajout au panier."
+    },
+    {
+     "name": "onNotify",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Clic sur « Me prévenir », si le produit est épuisé."
+    }
+   ]
+  }
+ ],
+ "ProductRow": [
+  {
+   "name": "ProductRow",
+   "description": "Ligne du tableau des produits (back-office). À placer dans le <tbody> de ProductTable.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom du produit."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix en euros."
+    },
+    {
+     "name": "status",
+     "type": "\"online\" | \"draft\" | \"sold-out\"",
+     "required": true,
+     "defaultValue": null,
+     "description": "État de publication."
+    },
+    {
+     "name": "stock",
+     "type": "\"sold-out\" | \"in-stock\" | \"limited-stock\" | \"low-stock\"",
+     "required": true,
+     "defaultValue": null,
+     "description": "Niveau de stock, affiché en badge."
+    },
+    {
+     "name": "editHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Page de modification du produit."
+    }
+   ]
+  },
+  {
+   "name": "ProductTable",
+   "description": "Tableau des produits, avec ses en-têtes de colonne. Il défile horizontalement si la place manque.",
+   "props": [
+    {
+     "name": "products",
+     "type": "ProductRowProps[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Produits, une ligne chacun (voir ProductRow)."
+    }
+   ]
+  }
+ ],
+ "ProfileCard": [
+  {
+   "name": "ProfileCard",
+   "description": "Présentation d'une personne de l'équipe.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prénom ou nom."
+    },
+    {
+     "name": "role",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Fonction dans l'équipe."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "quote",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Citation, sans guillemets."
+    },
+    {
+     "name": "layout",
+     "type": "\"portrait\" | \"compact\"",
+     "required": false,
+     "defaultValue": "portrait",
+     "description": "portrait : photo au-dessus. compact : petite photo à gauche."
+    }
+   ]
+  }
+ ],
+ "PromoCode": [
+  {
+   "name": "PromoCode",
+   "description": "Saisie d'un code promo.",
+   "props": [
+    {
+     "name": "onApply",
+     "type": "(code: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le code saisi."
+    },
+    {
+     "name": "applied",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Code accepté : le bouton disparaît et le champ passe en vert d'eau."
+    },
+    {
+     "name": "message",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message sous le champ après acceptation."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur."
+    },
+    {
+     "name": "defaultValue",
+     "type": "string",
+     "required": false,
+     "defaultValue": "",
+     "description": "Code prérempli."
+    },
+    {
+     "name": "buttonVariant",
+     "type": "\"primary\" | \"secondary\" | \"secondary-alt\" | \"mono\"",
+     "required": false,
+     "defaultValue": "primary",
+     "description": "Style du bouton « Appliquer »."
+    }
+   ]
+  }
+ ],
+ "ReviewCard": [
+  {
+   "name": "ReviewCard",
+   "description": "Avis client, côté boutique ou en modération.",
+   "props": [
+    {
+     "name": "rating",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Note de 0 à 5."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte de l'avis."
+    },
+    {
+     "name": "author",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prénom de l'auteur."
+    },
+    {
+     "name": "date",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Date de l'avis."
+    },
+    {
+     "name": "verified",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche « Achat vérifié »."
+    },
+    {
+     "name": "moderation",
+     "type": "{ status: \"new\" | \"promo-pink\" | \"promo-orange\" | \"promo-red\" | \"in-stock\" | \"limited-stock\" | \"low-stock\" | \"sold-out\" | \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\" | \"draft\"; onPublish: () => void; onReject: () => void; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Modération (back-office) : statut et boutons Publier, Refuser."
+    }
+   ]
+  }
+ ],
+ "SearchField": [
+  {
+   "name": "SearchField",
+   "description": "Recherche avec suggestions. Flèches pour parcourir, Entrée pour choisir, Échap pour fermer.",
+   "props": [
+    {
+     "name": "value",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte saisi."
+    },
+    {
+     "name": "onChange",
+     "type": "(value: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le texte à chaque frappe."
+    },
+    {
+     "name": "onSearch",
+     "type": "(query: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Lancée avec Entrée ou au clic sur une suggestion."
+    },
+    {
+     "name": "suggestions",
+     "type": "string[]",
+     "required": false,
+     "defaultValue": "[]",
+     "description": "Propositions affichées pendant la saisie. Le parent les filtre."
+    },
+    {
+     "name": "onSeeAll",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche « Voir tous les résultats » au bas de la liste."
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Rechercher vos produits",
+     "description": "Intitulé du champ."
+    }
+   ]
+  }
+ ],
+ "SectionTitle": [
+  {
+   "name": "SectionTitle",
+   "description": "Titre de section, avec sous-titre et lien facultatifs.",
+   "props": [
+    {
+     "name": "title",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "subtitle",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Phrase sous le titre."
+    },
+    {
+     "name": "level",
+     "type": "\"h1\" | \"h2\" | \"h3\"",
+     "required": false,
+     "defaultValue": "h2",
+     "description": "Niveau du titre : il fixe la balise et la taille."
+    },
+    {
+     "name": "align",
+     "type": "\"left\" | \"center\"",
+     "required": false,
+     "defaultValue": "left",
+     "description": "Alignement du texte."
+    },
+    {
+     "name": "link",
+     "type": "{ label: string; href: string; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Lien « Voir tout » à droite du titre."
+    }
+   ]
+  }
+ ],
+ "Step": [
+  {
+   "name": "Step",
+   "description": "Étape numérotée d'un mode d'emploi.",
+   "props": [
+    {
+     "name": "number",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Numéro affiché dans la pastille."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Détail, affiché sur desktop seulement."
+    },
+    {
+     "name": "connector",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": "true",
+     "description": "Trait vers l'étape suivante, sur desktop."
+    }
+   ]
+  }
+ ],
+ "StockAlertCard": [
+  {
+   "name": "StockAlertCard",
+   "description": "Alerte de retour en stock.",
+   "props": [
+    {
+     "name": "product",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom du produit."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "since",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Date de création de l'alerte, par exemple « 3 novembre »."
+    },
+    {
+     "name": "onDisable",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur « Désactiver l'alerte »."
+    },
+    {
+     "name": "onView",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur « Voir le produit »."
+    },
+    {
+     "name": "available",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Le produit est revenu en stock."
+    }
+   ]
+  }
+ ],
+ "TextArea": [
+  {
+   "name": "TextArea",
+   "description": "Champ de texte sur plusieurs lignes, avec compteur.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Intitulé du champ. Il se place sur le contour dès que le champ est actif ou rempli."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur. Sa présence passe le champ en rouge."
+    },
+    {
+     "name": "success",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Contour vert d'eau : valeur vérifiée."
+    },
+    {
+     "name": "disabled",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bloque la saisie et estompe le champ."
+    },
+    {
+     "name": "maxLength",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Longueur conseillée. Le compteur passe au rouge au-delà, sans bloquer la saisie."
+    }
+   ]
+  }
+ ],
+ "TextBlock": [
+  {
+   "name": "TextBlock",
+   "description": "Texte courant sur une à quatre colonnes. Une seule colonne sur mobile.",
+   "props": [
+    {
+     "name": "columns",
+     "type": "{ heading?: string | undefined; text: ReactNode; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une entrée par colonne, quatre au plus."
+    }
+   ]
+  }
+ ],
+ "Toast": [
+  {
+   "name": "Toast",
+   "description": "Message bref après une action. Il est annoncé aux lecteurs d'écran.",
+   "props": [
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Message."
+    },
+    {
+     "name": "type",
+     "type": "\"success\" | \"error\" | \"info\"",
+     "required": false,
+     "defaultValue": "success",
+     "description": "Choisit l'icône. Une erreur est annoncée tout de suite aux lecteurs d'écran."
+    },
+    {
+     "name": "action",
+     "type": "{ label: string; onClick: () => void; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Action facultative à droite du message."
+    }
+   ]
+  }
+ ],
+ "TocLink": [
+  {
+   "name": "TocLink",
+   "description": "Lien d'un sommaire.",
+   "props": [
+    {
+     "name": "active",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Section en cours de lecture."
+    }
+   ]
+  }
+ ],
+ "TodoItem": [
+  {
+   "name": "TodoItem",
+   "description": "Tâche à cocher (back-office).",
+   "props": [
+    {
+     "name": "task",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Tâche à faire."
+    },
+    {
+     "name": "done",
+     "type": "boolean",
+     "required": true,
+     "defaultValue": null,
+     "description": "La tâche est-elle terminée ?"
+    },
+    {
+     "name": "onToggle",
+     "type": "(done: boolean) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le nouvel état de la case."
+    },
+    {
+     "name": "due",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Échéance ou statut, sous la tâche."
+    },
+    {
+     "name": "urgent",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "En retard ou à traiter en premier."
+    },
+    {
+     "name": "onOpen",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche « Ouvrir » à droite."
+    }
+   ]
+  }
+ ],
+ "TrendingCard": [
+  {
+   "name": "TrendingCard",
+   "description": "Carte tendance, en forme d'arche.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte court sous le titre."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "onAdd",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ajout au panier."
+    }
+   ]
+  }
+ ],
+ "AuthForm": [
+  {
+   "name": "AuthForm",
+   "description": "Connexion et création de compte.",
+   "props": [
+    {
+     "name": "onSubmit",
+     "type": "(values: AuthValues) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit les valeurs du formulaire."
+    },
+    {
+     "name": "onSwitchMode",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Passe de la connexion à l'inscription, et inversement."
+    },
+    {
+     "name": "onSocial",
+     "type": "(provider: SocialProvider) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit le service choisi : apple, google ou facebook."
+    },
+    {
+     "name": "mode",
+     "type": "\"login\" | \"signup\"",
+     "required": false,
+     "defaultValue": "login",
+     "description": "login : connexion. signup : création de compte."
+    },
+    {
+     "name": "forgotHref",
+     "type": "string",
+     "required": false,
+     "defaultValue": "/mot-de-passe-oublie",
+     "description": "Page « Mot de passe oublié »."
+    },
+    {
+     "name": "errors",
+     "type": "Partial<Record<\"firstName\" | \"email\" | \"password\", string>>",
+     "required": false,
+     "defaultValue": "{}",
+     "description": "Messages d'erreur par champ."
+    },
+    {
+     "name": "loading",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Envoi en cours : le bouton affiche une attente."
+    }
+   ]
+  }
+ ],
+ "Bullets": [
+  {
+   "name": "Bullets",
+   "description": "Liste à puces.",
+   "props": [
+    {
+     "name": "items",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ligne par puce."
+    },
+    {
+     "name": "marker",
+     "type": "\"dot\" | \"check\" | \"icon\"",
+     "required": false,
+     "defaultValue": null,
+     "description": "Forme de la puce."
+    },
+    {
+     "name": "icon",
+     "type": "IconName",
+     "required": false,
+     "defaultValue": null,
+     "description": "Pictogramme pour marker=\"icon\"."
+    },
+    {
+     "name": "columns",
+     "type": "1 | 2",
+     "required": false,
+     "defaultValue": "1",
+     "description": "Deux colonnes sur desktop seulement."
+    }
+   ]
+  }
+ ],
+ "Carousel": [
+  {
+   "name": "Carousel",
+   "description": "Défilement horizontal natif, avec flèches sur desktop et points de position.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ce que contient le carrousel, par exemple « Avis clients »."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une carte par enfant."
+    },
+    {
+     "name": "cardWidth",
+     "type": "number",
+     "required": false,
+     "defaultValue": "320",
+     "description": "Largeur d'une carte en pixels. Sur un petit écran, elle se limite à 88 % pour laisser voir la suivante."
+    }
+   ]
+  }
+ ],
+ "Cart": [
+  {
+   "name": "Cart",
+   "description": "Page panier.",
+   "props": [
+    {
+     "name": "items",
+     "type": "CartLine[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Lignes du panier, avec un id unique chacune."
+    },
+    {
+     "name": "subtotal",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Sous-total en euros."
+    },
+    {
+     "name": "onQuantityChange",
+     "type": "(id: string, quantity: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la ligne et sa nouvelle quantité."
+    },
+    {
+     "name": "onRemove",
+     "type": "(id: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la ligne à retirer."
+    },
+    {
+     "name": "onCheckout",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Passage à la commande."
+    },
+    {
+     "name": "shipping",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Frais de livraison en euros. 0 s'affiche « Offerte »."
+    },
+    {
+     "name": "total",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Total à payer en euros."
+    },
+    {
+     "name": "continueHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Retour au catalogue."
+    },
+    {
+     "name": "onNotify",
+     "type": "((id: string) => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Reçoit l'id du produit épuisé."
+    }
+   ]
+  },
+  {
+   "name": "MiniCart",
+   "description": "Aperçu du panier, ouvert depuis l'en-tête.",
+   "props": [
+    {
+     "name": "items",
+     "type": "CartLine[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Lignes du panier, avec un id unique chacune."
+    },
+    {
+     "name": "subtotal",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Sous-total en euros."
+    },
+    {
+     "name": "onQuantityChange",
+     "type": "(id: string, quantity: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la ligne et sa nouvelle quantité."
+    },
+    {
+     "name": "onRemove",
+     "type": "(id: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la ligne à retirer."
+    },
+    {
+     "name": "onCheckout",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Passage à la commande."
+    },
+    {
+     "name": "cartHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de la page panier."
+    },
+    {
+     "name": "onClose",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Fermeture."
+    },
+    {
+     "name": "onNotify",
+     "type": "((id: string) => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Reçoit l'id du produit épuisé."
+    }
+   ]
+  }
+ ],
+ "CatalogFilter": [
+  {
+   "name": "CatalogFilterBar",
+   "description": "Barre de filtres au-dessus du catalogue.",
+   "props": [
+    {
+     "name": "filters",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Filtres proposés, sans « Tous »."
+    },
+    {
+     "name": "selected",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Filtres appliqués. Une liste vide équivaut à « Tous »."
+    },
+    {
+     "name": "onChange",
+     "type": "(selected: string[]) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle valeur."
+    },
+    {
+     "name": "resultCount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre de produits trouvés."
+    },
+    {
+     "name": "sort",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Liste de tri (voir Dropdown)."
+    }
+   ]
+  },
+  {
+   "name": "CatalogFilterSheet",
+   "description": "Panneau complet de filtres, surtout pour mobile.",
+   "props": [
+    {
+     "name": "filters",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Filtres proposés, sans « Tous »."
+    },
+    {
+     "name": "selected",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Filtres appliqués. Une liste vide équivaut à « Tous »."
+    },
+    {
+     "name": "onChange",
+     "type": "(selected: string[]) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la nouvelle valeur."
+    },
+    {
+     "name": "resultCount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre de produits trouvés."
+    },
+    {
+     "name": "onClose",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Fermeture."
+    },
+    {
+     "name": "onApply",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Clic sur « Voir les produits »."
+    },
+    {
+     "name": "onReset",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Remise à zéro."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Filtres",
+     "description": "Titre."
+    },
+    {
+     "name": "tagsTitle",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Pour qui",
+     "description": "Titre du groupe de pastilles."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Autres groupes : parfums (ChoiceGroup), prix (PriceRange)."
+    }
+   ]
+  }
+ ],
+ "ContactForm": [
+  {
+   "name": "ContactForm",
+   "description": "Formulaire de contact.",
+   "props": [
+    {
+     "name": "onSubmit",
+     "type": "(values: ContactValues) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit prénom, e-mail et message."
+    },
+    {
+     "name": "errors",
+     "type": "Partial<ContactValues>",
+     "required": false,
+     "defaultValue": "{}",
+     "description": "Erreurs par champ, calculées par l'application après l'envoi."
+    },
+    {
+     "name": "loading",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Envoi en cours."
+    },
+    {
+     "name": "sent",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message envoyé : remplace les champs par une confirmation."
+    },
+    {
+     "name": "onReset",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Clic sur « Envoyer un autre message »."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Écrivez-nous",
+     "description": "Titre."
+    }
+   ]
+  }
+ ],
+ "CtaBanner": [
+  {
+   "name": "CtaBanner",
+   "description": "Bandeau d'appel à l'action, sur toute la largeur.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "actions",
+     "type": "Action[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ou deux actions (voir CtaActions)."
+    },
+    {
+     "name": "variant",
+     "type": "\"simple\" | \"image\" | \"image-bg\"",
+     "required": false,
+     "defaultValue": "simple",
+     "description": "simple : centré, sans image. image : photo à droite. image-bg : photo en fond."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Photo, pour les variantes image et image-bg."
+    }
+   ]
+  }
+ ],
+ "Faq": [
+  {
+   "name": "Faq",
+   "description": "Questions fréquentes. Ouvrir une question referme la précédente.",
+   "props": [
+    {
+     "name": "items",
+     "type": "{ question: string; answer: string; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Questions et réponses, dans l'ordre."
+    },
+    {
+     "name": "contactHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de la page contact."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Questions fréquentes",
+     "description": "Titre."
+    },
+    {
+     "name": "subtitle",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Phrase sous le titre."
+    },
+    {
+     "name": "defaultOpen",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Position de la question ouverte au départ (0 pour la première)."
+    }
+   ]
+  }
+ ],
+ "Features": [
+  {
+   "name": "Features",
+   "description": "Groupe d'arguments de réassurance.",
+   "props": [
+    {
+     "name": "features",
+     "type": "Omit<FeatureProps, \"layout\">[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Arguments à afficher (voir Feature)."
+    },
+    {
+     "name": "layout",
+     "type": "\"inline\" | \"columns\"",
+     "required": false,
+     "defaultValue": "inline",
+     "description": "inline : côte à côte sur desktop. columns : empilés."
+    }
+   ]
+  }
+ ],
+ "Footer": [
+  {
+   "name": "Footer",
+   "description": "Pied de page.",
+   "props": [
+    {
+     "name": "tagline",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Phrase sous le logo."
+    },
+    {
+     "name": "socials",
+     "type": "{ name: string; icon: \"facebook\" | \"instagram\" | \"tiktok\"; href: string; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Réseaux sociaux."
+    },
+    {
+     "name": "columns",
+     "type": "{ title: string; links: NavLink[]; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Colonnes de liens. Sur mobile, elles deviennent des volets."
+    },
+    {
+     "name": "contact",
+     "type": "{ address: string; phone: string; email: string; }",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse, téléphone et e-mail."
+    },
+    {
+     "name": "hours",
+     "type": "string[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ligne par plage horaire."
+    },
+    {
+     "name": "payments",
+     "type": "(\"apple-pay\" | \"google-pay\" | \"paypal\" | \"visa\" | \"mastercard\" | \"klarna\" | \"stripe\" | \"amex\" | \"amazon-pay\" | \"bitcoin-cash\" | \"jcb\" | \"unionpay\" | \"venmo\")[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Moyens de paiement acceptés."
+    },
+    {
+     "name": "legal",
+     "type": "NavLink[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Liens légaux."
+    },
+    {
+     "name": "copyright",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Mention de droits."
+    },
+    {
+     "name": "onSubscribe",
+     "type": "(email: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'adresse e-mail saisie."
+    },
+    {
+     "name": "banner",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bandeau au-dessus du pied de page (voir CtaBanner)."
+    },
+    {
+     "name": "country",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Sélecteur de pays ou de langue."
+    }
+   ]
+  }
+ ],
+ "Header": [
+  {
+   "name": "Header",
+   "description": "En-tête du site. Sur mobile, le menu s'ouvre sous la barre.",
+   "props": [
+    {
+     "name": "nav",
+     "type": "NavLink[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Entrées du menu."
+    },
+    {
+     "name": "search",
+     "type": "SearchFieldProps",
+     "required": true,
+     "defaultValue": null,
+     "description": "Réglages de la recherche (valeur, suggestions, actions)."
+    },
+    {
+     "name": "announcement",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bandeau du haut."
+    },
+    {
+     "name": "currentHref",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Adresse de la page en cours, pour marquer l'entrée du menu."
+    },
+    {
+     "name": "cartCount",
+     "type": "number",
+     "required": false,
+     "defaultValue": "0",
+     "description": "Nombre d'articles au panier. Au-dessus de 0, le point devient actif."
+    },
+    {
+     "name": "links",
+     "type": "{ home: string; account: string; favorites: string; cart: string; }",
+     "required": false,
+     "defaultValue": "{ home: '/', account: '/compte', favorites: '/favoris', cart: '/panier' }",
+     "description": "Adresses des icônes."
+    },
+    {
+     "name": "promo",
+     "type": "{ title: string; text: string; image: string; href: string; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Encart du menu mobile."
+    }
+   ]
+  },
+  {
+   "name": "BackOfficeHeader",
+   "description": "En-tête du back-office.",
+   "props": [
+    {
+     "name": "nav",
+     "type": "NavLink[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Entrées du menu."
+    },
+    {
+     "name": "user",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prénom de la personne connectée."
+    },
+    {
+     "name": "currentHref",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Adresse de la page en cours."
+    }
+   ]
+  }
+ ],
+ "Hero": [
+  {
+   "name": "Hero",
+   "description": "Bandeau d'ouverture d'une page. Un seul par page : il porte le <h1>.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "subtitle",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Phrase sous le titre."
+    },
+    {
+     "name": "actions",
+     "type": "Action[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ou deux actions."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Inutile pour le format centered."
+    },
+    {
+     "name": "imageAlt",
+     "type": "string",
+     "required": false,
+     "defaultValue": "",
+     "description": "Texte alternatif de l'image."
+    },
+    {
+     "name": "layout",
+     "type": "\"split-left\" | \"split-right\" | \"centered\" | \"image-left\" | \"image-right\"",
+     "required": false,
+     "defaultValue": "split-left",
+     "description": "split-* : texte et image côte à côte. centered : texte seul. image-* : image en fond, carte de texte de ce côté."
+    }
+   ]
+  }
+ ],
+ "ImageText": [
+  {
+   "name": "ImageText",
+   "description": "Image et texte côte à côte ou empilés.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte principal."
+    },
+    {
+     "name": "image",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de l'image."
+    },
+    {
+     "name": "imageAlt",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte alternatif de l'image."
+    },
+    {
+     "name": "action",
+     "type": "Action",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bouton d'action (libellé, puis href ou onClick)."
+    },
+    {
+     "name": "imagePosition",
+     "type": "\"left\" | \"right\" | \"top\" | \"down\"",
+     "required": false,
+     "defaultValue": "left",
+     "description": "Place de l'image. left et right deviennent « au-dessus » sur mobile."
+    }
+   ]
+  }
+ ],
+ "ImageUpload": [
+  {
+   "name": "ImageUpload",
+   "description": "Envoi des photos d'un produit (back-office) : dépôt, progression, tri et erreur.",
+   "props": [
+    {
+     "name": "images",
+     "type": "UploadedImage[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Images déjà envoyées. La première est l'image principale."
+    },
+    {
+     "name": "onFiles",
+     "type": "(files: File[]) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit les fichiers choisis ou déposés. La vérification du poids reste à l'application."
+    },
+    {
+     "name": "onRemove",
+     "type": "(id: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de l'image à supprimer."
+    },
+    {
+     "name": "onReorder",
+     "type": "(from: number, to: number) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Déplace une image d'une position à une autre."
+    },
+    {
+     "name": "uploading",
+     "type": "{ name: string; progress: number; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Envoi en cours."
+    },
+    {
+     "name": "onCancel",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Annule l'envoi en cours."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Erreur du dernier envoi."
+    },
+    {
+     "name": "max",
+     "type": "number",
+     "required": false,
+     "defaultValue": "8",
+     "description": "Nombre maximal d'images."
+    }
+   ]
+  }
+ ],
+ "MapText": [
+  {
+   "name": "MapText",
+   "description": "Carte, adresse et horaires.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "address",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse postale."
+    },
+    {
+     "name": "hours",
+     "type": "{ day: string; time: string; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Un jour ou une plage de jours par ligne."
+    },
+    {
+     "name": "directionsHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Lien vers l'itinéraire."
+    }
+   ]
+  }
+ ],
+ "MapView": [
+  {
+   "name": "MapView",
+   "description": "Fond de carte statique. À remplacer par un vrai service de carte en production.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Description du lieu, pour la lecture d'écran."
+    },
+    {
+     "name": "theme",
+     "type": "\"standard\" | \"silver\" | \"retro\" | \"night\" | \"dark\" | \"aubergine\"",
+     "required": false,
+     "defaultValue": "standard",
+     "description": "Style du fond de carte."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Repère posé au centre."
+    }
+   ]
+  }
+ ],
+ "Modal": [
+  {
+   "name": "Modal",
+   "description": "Fenêtre modale. Au centre sur desktop, en panneau du bas sur mobile.",
+   "props": [
+    {
+     "name": "open",
+     "type": "boolean",
+     "required": true,
+     "defaultValue": null,
+     "description": "La fenêtre est-elle ouverte ?"
+    },
+    {
+     "name": "onClose",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Appelée par la croix, la touche Échap et le clic sur le fond."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "children",
+     "type": "ReactNode",
+     "required": true,
+     "defaultValue": null,
+     "description": "Contenu sous le titre."
+    },
+    {
+     "name": "actions",
+     "type": "Action[]",
+     "required": false,
+     "defaultValue": null,
+     "description": "Une ou deux actions (voir CtaActions)."
+    },
+    {
+     "name": "mascot",
+     "type": "\"neutre\" | \"content\" | \"cool\" | \"emerveillee\" | \"hilare\" | \"amoureuse\" | \"bisou\" | \"sereine\" | \"dodo\" | \"blasee\" | \"impassible\" | \"ko\" | \"genee\" | \"paniquee\" | \"enervee\" | \"triste\" | \"suppliante\" | \"en-larmes\"",
+     "required": false,
+     "defaultValue": null,
+     "description": "Expression de la mascotte."
+    }
+   ]
+  }
+ ],
+ "Newsletter": [
+  {
+   "name": "Newsletter",
+   "description": "Inscription à la newsletter.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte principal."
+    },
+    {
+     "name": "onSubscribe",
+     "type": "(email: string) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'adresse e-mail saisie."
+    },
+    {
+     "name": "error",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Message d'erreur sous le champ."
+    },
+    {
+     "name": "confirmation",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Remplace le formulaire par ce message."
+    },
+    {
+     "name": "layout",
+     "type": "\"band\" | \"card\"",
+     "required": false,
+     "defaultValue": "band",
+     "description": "band : bandeau pleine largeur. card : carte avec mascotte."
+    },
+    {
+     "name": "onClose",
+     "type": "(() => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Affiche une croix sur la carte."
+    }
+   ]
+  }
+ ],
+ "OrderSummary": [
+  {
+   "name": "OrderSummary",
+   "description": "Récapitulatif de commande.",
+   "props": [
+    {
+     "name": "lines",
+     "type": "{ label: string; amount: string | number; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Un nombre s'affiche en euros, un texte tel quel (« Offerte »)."
+    },
+    {
+     "name": "total",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Montant total en euros."
+    },
+    {
+     "name": "onCheckout",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Passage à la commande."
+    },
+    {
+     "name": "promo",
+     "type": "ReactNode",
+     "required": false,
+     "defaultValue": null,
+     "description": "Saisie du code promo (voir PromoCode)."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Récapitulatif",
+     "description": "Titre."
+    },
+    {
+     "name": "collapsed",
+     "type": "boolean",
+     "required": false,
+     "defaultValue": null,
+     "description": "Replié au départ : seul le total est visible."
+    }
+   ]
+  }
+ ],
+ "Popup": [
+  {
+   "name": "Popup",
+   "description": "Encart d'information qui ne bloque pas la page. Le parent choisit sa place (coin de l'écran...).",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte principal."
+    },
+    {
+     "name": "actions",
+     "type": "Action[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Une ou deux actions (voir CtaActions)."
+    },
+    {
+     "name": "onClose",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Fermeture."
+    },
+    {
+     "name": "mascot",
+     "type": "\"neutre\" | \"content\" | \"cool\" | \"emerveillee\" | \"hilare\" | \"amoureuse\" | \"bisou\" | \"sereine\" | \"dodo\" | \"blasee\" | \"impassible\" | \"ko\" | \"genee\" | \"paniquee\" | \"enervee\" | \"triste\" | \"suppliante\" | \"en-larmes\"",
+     "required": false,
+     "defaultValue": "paniquee",
+     "description": "Expression de la mascotte."
+    }
+   ]
+  }
+ ],
+ "ProductInfo": [
+  {
+   "name": "ProductInfo",
+   "description": "Colonne d'informations de la fiche produit.",
+   "props": [
+    {
+     "name": "name",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nom affiché."
+    },
+    {
+     "name": "description",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte court sous le titre."
+    },
+    {
+     "name": "price",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Prix en euros."
+    },
+    {
+     "name": "rating",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Note de 0 à 5."
+    },
+    {
+     "name": "reviewCount",
+     "type": "number",
+     "required": true,
+     "defaultValue": null,
+     "description": "Nombre d'avis."
+    },
+    {
+     "name": "details",
+     "type": "{ label: string; value: string; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Caractéristiques, dans l'ordre d'affichage."
+    },
+    {
+     "name": "deliveryNote",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Conditions de livraison et de retour."
+    },
+    {
+     "name": "favorite",
+     "type": "boolean",
+     "required": true,
+     "defaultValue": null,
+     "description": "Le produit est-il dans les favoris ?"
+    },
+    {
+     "name": "onFavorite",
+     "type": "() => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Ajout ou retrait des favoris."
+    },
+    {
+     "name": "onAdd",
+     "type": "(selection: { quantity: number; format: string; }) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit la quantité et le format choisis."
+    },
+    {
+     "name": "oldPrice",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Ancien prix en euros, affiché barré."
+    },
+    {
+     "name": "badge",
+     "type": "{ variant: \"new\" | \"promo-pink\" | \"promo-orange\" | \"promo-red\" | \"in-stock\" | \"limited-stock\" | \"low-stock\" | \"sold-out\" | \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\" | \"draft\"; label?: string; }",
+     "required": false,
+     "defaultValue": null,
+     "description": "Badge au-dessus du nom (variante et texte)."
+    },
+    {
+     "name": "formats",
+     "type": "string[]",
+     "required": false,
+     "defaultValue": "[]",
+     "description": "Formats en vente. Sans eux, la liste disparaît."
+    },
+    {
+     "name": "maxQuantity",
+     "type": "number",
+     "required": false,
+     "defaultValue": null,
+     "description": "Quantité maximale autorisée."
+    }
+   ]
+  }
+ ],
+ "StateMessage": [
+  {
+   "name": "StateMessage",
+   "description": "État vide, page introuvable ou fin de parcours : la mascotte, une phrase et une sortie.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "text",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Texte principal."
+    },
+    {
+     "name": "action",
+     "type": "Action",
+     "required": false,
+     "defaultValue": null,
+     "description": "Bouton d'action (libellé, puis href ou onClick)."
+    },
+    {
+     "name": "mascot",
+     "type": "\"neutre\" | \"content\" | \"cool\" | \"emerveillee\" | \"hilare\" | \"amoureuse\" | \"bisou\" | \"sereine\" | \"dodo\" | \"blasee\" | \"impassible\" | \"ko\" | \"genee\" | \"paniquee\" | \"enervee\" | \"triste\" | \"suppliante\" | \"en-larmes\"",
+     "required": false,
+     "defaultValue": "impassible",
+     "description": "Expression de la mascotte."
+    }
+   ]
+  }
+ ],
+ "Steps": [
+  {
+   "name": "Steps",
+   "description": "Mode d'emploi en étapes numérotées : en ligne sur desktop, empilé sur mobile.",
+   "props": [
+    {
+     "name": "steps",
+     "type": "Omit<StepProps, \"number\" | \"connector\">[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Étapes, dans l'ordre (titre et texte)."
+    }
+   ]
+  }
+ ],
+ "Tabs": [
+  {
+   "name": "Tabs",
+   "description": "Onglets. Flèches gauche et droite pour passer de l'un à l'autre.",
+   "props": [
+    {
+     "name": "label",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Intitulé du groupe d'onglets, pour la lecture d'écran."
+    },
+    {
+     "name": "items",
+     "type": "{ id: string; label: string; count?: number | undefined; content: ReactNode; }[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Onglets, avec un id unique, un intitulé, un compteur facultatif et leur contenu."
+    },
+    {
+     "name": "defaultTab",
+     "type": "string",
+     "required": false,
+     "defaultValue": null,
+     "description": "Onglet ouvert au départ. Par défaut, le premier."
+    }
+   ]
+  }
+ ],
+ "Toc": [
+  {
+   "name": "Toc",
+   "description": "Sommaire d'une longue page. Sur mobile, il se replie dans un volet.",
+   "props": [
+    {
+     "name": "items",
+     "type": "NavLink[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Sections de la page."
+    },
+    {
+     "name": "activeHref",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Adresse de la section en cours, par exemple « #livraison »."
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "required": false,
+     "defaultValue": "Sommaire",
+     "description": "Titre."
+    }
+   ]
+  }
+ ],
+ "TodoList": [
+  {
+   "name": "TodoList",
+   "description": "Tâches du jour (back-office), avec un message quand tout est à jour.",
+   "props": [
+    {
+     "name": "title",
+     "type": "string",
+     "required": true,
+     "defaultValue": null,
+     "description": "Titre."
+    },
+    {
+     "name": "items",
+     "type": "(Omit<TodoItemProps, \"onToggle\" | \"onOpen\"> & { id: string; })[]",
+     "required": true,
+     "defaultValue": null,
+     "description": "Tâches, avec un id unique chacune. Une liste vide affiche un message."
+    },
+    {
+     "name": "onToggle",
+     "type": "(id: string, done: boolean) => void",
+     "required": true,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la tâche et son nouvel état."
+    },
+    {
+     "name": "onOpen",
+     "type": "((id: string) => void)",
+     "required": false,
+     "defaultValue": null,
+     "description": "Reçoit l'id de la tâche à ouvrir."
+    }
+   ]
+  }
+ ]
+}

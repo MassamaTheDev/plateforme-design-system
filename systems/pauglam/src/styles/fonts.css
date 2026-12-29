@@ -1,0 +1,20 @@
+/* Deux familles, pas une de plus. Sous-ensemble latin seulement (couvre le français, œ et €). */
+@font-face {
+  font-family: 'Fredoka Variable';
+  font-display: swap;
+  font-weight: 300 700;
+  src: url('@fontsource-variable/fredoka/files/fredoka-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Nunito Variable';
+  font-display: swap;
+  font-weight: 200 1000;
+  src: url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Nunito Variable';
+  font-display: swap;
+  font-style: italic;
+  font-weight: 200 1000;
+  src: url('@fontsource-variable/nunito/files/nunito-latin-wght-italic.woff2') format('woff2');
+}

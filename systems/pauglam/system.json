@@ -1,0 +1,687 @@
+{
+  "name": "Pauglam",
+  "summary": "Cosmétiques artisanaux : un univers rose et crème, des formes rondes et une mascotte.",
+  "figma": "https://www.figma.com/design/IWLkYGzQyKI8YVavSkwuHX/PAUGLAM---REBRANDING-X-WEB-DESIGN",
+  "cover": "Hero/Split",
+  "previewCss": "docs/docs.css",
+  "examples": "docs/examples",
+  "props": "docs/props.json",
+  "tokens": "tokens/tokens.json",
+  "tokensCss": "src/styles/tokens.css",
+  "themeCss": "src/styles/theme.css",
+  "components": [
+    {
+      "name": "Button",
+      "level": "Atoms",
+      "figma": "atoms/button/set-legacy",
+      "node": "6687:21350",
+      "notes": [
+        "Un seul bouton primary par écran.",
+        "La taille xs (36 px) est à éviter pour une action principale sur mobile : préférez l (50 px).",
+        "Avec href, le composant rend une vraie balise <a>."
+      ]
+    },
+    {
+      "name": "CommentButton",
+      "level": "Atoms",
+      "figma": "atoms/button/comment",
+      "node": "6693:22962",
+      "notes": [
+        "Le parent pilote status : idle, sending, puis done."
+      ]
+    },
+    {
+      "name": "FavoriteButton",
+      "level": "Atoms",
+      "figma": "atoms/button/favorite",
+      "node": "6993:979",
+      "notes": [
+        "aria-pressed annonce l’état. Donnez productName pour un intitulé précis."
+      ]
+    },
+    {
+      "name": "QuantityInput",
+      "level": "Atoms",
+      "figma": "atoms/button/quantity",
+      "node": "6993:992",
+      "notes": [
+        "La nouvelle valeur est annoncée à chaque clic."
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "level": "Atoms",
+      "figma": "atoms/button/toggle, type checkbox",
+      "node": "3342:31724",
+      "notes": [
+        "Repose sur un <input> natif : fonctionne dans un formulaire sans code."
+      ]
+    },
+    {
+      "name": "Radio",
+      "level": "Atoms",
+      "figma": "atoms/button/toggle, type radio",
+      "node": "3342:31724",
+      "notes": [
+        "Les flèches du clavier passent d’un bouton à l’autre au sein d’un même name."
+      ]
+    },
+    {
+      "name": "Switch",
+      "level": "Atoms",
+      "figma": "atoms/button/toggle, type switch",
+      "node": "3342:31724",
+      "notes": [
+        "À réserver aux réglages à effet immédiat. Dans un formulaire à valider, préférez Checkbox."
+      ]
+    },
+    {
+      "name": "NavItem",
+      "level": "Atoms",
+      "figma": "atoms/button/nav-item",
+      "node": "2696:4199"
+    },
+    {
+      "name": "TextLink",
+      "level": "Atoms",
+      "figma": "atoms/button/link",
+      "node": "7096:17445",
+      "notes": [
+        "Toujours souligné : la couleur seule ne suffit pas à repérer un lien."
+      ]
+    },
+    {
+      "name": "TagFilter",
+      "level": "Atoms",
+      "figma": "atoms/tag-filter",
+      "node": "6687:15251"
+    },
+    {
+      "name": "Badge",
+      "level": "Atoms",
+      "figma": "atoms/badge",
+      "node": "6687:15252",
+      "notes": [
+        "Le texte porte le sens, la couleur le renforce. Ne supprimez jamais le texte."
+      ]
+    },
+    {
+      "name": "Price",
+      "level": "Atoms",
+      "figma": "atoms/price",
+      "node": "6993:964",
+      "notes": [
+        "Passez un nombre, jamais un texte : le format français est appliqué partout de la même façon."
+      ]
+    },
+    {
+      "name": "Rating",
+      "level": "Atoms",
+      "figma": "atoms/rating, atoms/rating/star",
+      "node": "6993:1155",
+      "notes": [
+        "Lecture seule. La note exacte est lue, l’affichage est arrondi à la demi-étoile."
+      ]
+    },
+    {
+      "name": "Pagination",
+      "level": "Atoms",
+      "figma": "atoms/stepper/page",
+      "node": "2960:14369",
+      "notes": [
+        "Sur mobile, « Précédent » et « Suivant » laissent la place aux numéros."
+      ]
+    },
+    {
+      "name": "Stepper",
+      "level": "Atoms",
+      "figma": "atoms/stepper/step-dot, atoms/stepper/compact",
+      "node": "7004:997"
+    },
+    {
+      "name": "IndicatorDot",
+      "level": "Atoms",
+      "figma": "atoms/indicator/dot",
+      "node": "2838:2284",
+      "notes": [
+        "Décoratif : placez l’information dans le nom accessible de l’icône."
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "level": "Atoms",
+      "figma": "atoms/breadcrumb, atoms/breadcrumb/link",
+      "node": "6944:40296"
+    },
+    {
+      "name": "PaymentMethod",
+      "level": "Atoms",
+      "figma": "atoms/payment-method",
+      "node": "2682:729",
+      "notes": [
+        "N’affichez que les moyens de paiement réellement acceptés."
+      ]
+    },
+    {
+      "name": "Range",
+      "level": "Atoms",
+      "figma": "atoms/range",
+      "node": "6994:984",
+      "notes": [
+        "Flèches pour avancer d’un pas, Début et Fin pour aller aux bornes."
+      ]
+    },
+    {
+      "name": "Loader",
+      "level": "Atoms",
+      "figma": "atoms/loader/arc, atoms/loader/pill",
+      "node": "2682:845",
+      "notes": [
+        "Les huit images de l’arc dans Figma deviennent une seule rotation CSS."
+      ]
+    },
+    {
+      "name": "Logo",
+      "level": "Atoms",
+      "figma": "atoms/logo",
+      "node": "7065:9258"
+    },
+    {
+      "name": "Image",
+      "level": "Atoms",
+      "figma": "atoms/image",
+      "node": "6995:991",
+      "notes": [
+        "alt est obligatoire. Laissez-le vide si un texte voisin dit déjà la même chose."
+      ]
+    },
+    {
+      "name": "Icon",
+      "level": "Atoms",
+      "figma": "Icons, Solar Icon Library",
+      "node": "6944:36845",
+      "notes": [
+        "La liste complète est dans la page Icônes."
+      ]
+    },
+    {
+      "name": "Mascot",
+      "level": "Atoms",
+      "figma": "atoms/mascot",
+      "node": "7075:7646",
+      "notes": [
+        "Toujours accompagnée d’un texte : son image est ignorée par les lecteurs d’écran."
+      ]
+    },
+    {
+      "name": "Field",
+      "level": "Blocs",
+      "figma": "bloc/input/field, atoms/input-unit",
+      "node": "2960:14162",
+      "notes": [
+        "Accepte tous les attributs d’un <input> : name, type, required, autoComplete...",
+        "Le message d’erreur est relié au champ par aria-describedby."
+      ]
+    },
+    {
+      "name": "SearchField",
+      "level": "Blocs",
+      "figma": "bloc/input/search",
+      "node": "6702:29835",
+      "notes": [
+        "Flèches pour parcourir, Entrée pour choisir, Échap pour fermer."
+      ],
+      "minHeight": 420
+    },
+    {
+      "name": "Dropdown",
+      "level": "Blocs",
+      "figma": "bloc/input/dropdown",
+      "node": "7045:3117",
+      "notes": [
+        "Flèches, Début, Fin et Entrée au clavier. Échap ferme et rend le focus au bouton."
+      ],
+      "minHeight": 430
+    },
+    {
+      "name": "PasswordField",
+      "level": "Blocs",
+      "figma": "bloc/input/password",
+      "node": "7047:3061",
+      "notes": [
+        "La jauge est une aide, pas une règle : le serveur doit vérifier le mot de passe."
+      ]
+    },
+    {
+      "name": "PhoneField",
+      "level": "Blocs",
+      "figma": "bloc/input/phone, atoms/input-prefix",
+      "node": "7048:3058"
+    },
+    {
+      "name": "TextArea",
+      "level": "Blocs",
+      "figma": "bloc/input/textarea",
+      "node": "7047:3093",
+      "notes": [
+        "Au-delà de maxLength, le champ passe en erreur mais laisse finir la phrase."
+      ]
+    },
+    {
+      "name": "PromoCode",
+      "level": "Blocs",
+      "figma": "bloc/input/promo-code",
+      "node": "7048:3117",
+      "notes": [
+        "Contient son propre <form> : ne le placez pas dans un autre formulaire."
+      ]
+    },
+    {
+      "name": "ChoiceGroup",
+      "level": "Blocs",
+      "figma": "bloc/input/choice-group",
+      "node": "7048:3209"
+    },
+    {
+      "name": "PriceRange",
+      "level": "Blocs",
+      "figma": "bloc/input/price-range",
+      "node": "7048:3273"
+    },
+    {
+      "name": "SectionTitle",
+      "level": "Blocs",
+      "figma": "bloc/section-title",
+      "node": "7017:1337",
+      "notes": [
+        "level fixe la balise et la taille. Un seul h1 par page."
+      ]
+    },
+    {
+      "name": "TextBlock",
+      "level": "Blocs",
+      "figma": "bloc/text",
+      "node": "7018:1340"
+    },
+    {
+      "name": "AccordionItem",
+      "level": "Blocs",
+      "figma": "bloc/accordion-item",
+      "node": "7050:3158",
+      "notes": [
+        "Repose sur <details> : fonctionne sans JavaScript et avec la recherche du navigateur."
+      ]
+    },
+    {
+      "name": "TocLink",
+      "level": "Blocs",
+      "figma": "bloc/toc-link",
+      "node": "7037:2405"
+    },
+    {
+      "name": "Step",
+      "level": "Blocs",
+      "figma": "bloc/step",
+      "node": "7037:2331"
+    },
+    {
+      "name": "Feature",
+      "level": "Blocs",
+      "figma": "bloc/feature",
+      "node": "7037:2355"
+    },
+    {
+      "name": "Bullet",
+      "level": "Blocs",
+      "figma": "bloc/bullet",
+      "node": "7037:2369"
+    },
+    {
+      "name": "Toast",
+      "level": "Blocs",
+      "figma": "bloc/toast",
+      "node": "7026:1807",
+      "notes": [
+        "Le composant n’affiche que le message. Sa position et sa durée restent à l’application."
+      ]
+    },
+    {
+      "name": "CtaActions",
+      "level": "Blocs",
+      "figma": "bloc/cta-actions",
+      "node": "7039:2449"
+    },
+    {
+      "name": "ProductCard",
+      "level": "Blocs",
+      "figma": "card/product",
+      "node": "7055:3525",
+      "notes": [
+        "Le bouton apparaît au survol et au clavier. Sur écran tactile, la carte mène à la fiche produit, où se trouve le bouton."
+      ]
+    },
+    {
+      "name": "CategoryCard",
+      "level": "Blocs",
+      "figma": "card/category",
+      "node": "7027:1758"
+    },
+    {
+      "name": "TrendingCard",
+      "level": "Blocs",
+      "figma": "card/trending",
+      "node": "7055:3570"
+    },
+    {
+      "name": "DealCard",
+      "level": "Blocs",
+      "figma": "card/deals, atoms/puces",
+      "node": "7056:3456",
+      "notes": [
+        "countdown reçoit des textes prêts : le calcul du temps restant reste à l’application."
+      ]
+    },
+    {
+      "name": "FeaturedProductCard",
+      "level": "Blocs",
+      "figma": "card/featured-products",
+      "node": "7056:3553"
+    },
+    {
+      "name": "BundleCard",
+      "level": "Blocs",
+      "figma": "card/bundle",
+      "node": "7056:3590"
+    },
+    {
+      "name": "OfferCard",
+      "level": "Blocs",
+      "figma": "card/offer",
+      "node": "7056:3631"
+    },
+    {
+      "name": "IngredientCard",
+      "level": "Blocs",
+      "figma": "card/ingredient",
+      "node": "7055:3536"
+    },
+    {
+      "name": "ReviewCard",
+      "level": "Blocs",
+      "figma": "card/review",
+      "node": "7027:2072"
+    },
+    {
+      "name": "ProfileCard",
+      "level": "Blocs",
+      "figma": "card/profile",
+      "node": "7027:2103"
+    },
+    {
+      "name": "ArticleCard",
+      "level": "Blocs",
+      "figma": "card/article",
+      "node": "7029:2053"
+    },
+    {
+      "name": "CartItem",
+      "level": "Blocs",
+      "figma": "bloc/cart-item",
+      "node": "7039:2610"
+    },
+    {
+      "name": "OrderCard",
+      "level": "Blocs",
+      "figma": "card/order",
+      "node": "7029:2264"
+    },
+    {
+      "name": "AddressCard",
+      "level": "Blocs",
+      "figma": "card/address",
+      "node": "7029:2318"
+    },
+    {
+      "name": "StockAlertCard",
+      "level": "Blocs",
+      "figma": "card/stock-alert",
+      "node": "7030:2233"
+    },
+    {
+      "name": "KpiCard",
+      "level": "Blocs",
+      "figma": "card/kpi",
+      "node": "7030:2255"
+    },
+    {
+      "name": "TodoItem",
+      "level": "Blocs",
+      "figma": "bloc/todo-item",
+      "node": "7039:2341"
+    },
+    {
+      "name": "ImageThumb",
+      "level": "Blocs",
+      "figma": "bloc/image-thumb",
+      "node": "7039:2393"
+    },
+    {
+      "name": "ProductRow",
+      "level": "Blocs",
+      "figma": "bloc/product-row",
+      "node": "7183:11055",
+      "notes": [
+        "Utilisez ProductTable : il fournit les en-têtes de colonne, indispensables à la lecture d’écran."
+      ]
+    },
+    {
+      "name": "Header",
+      "level": "Modules",
+      "figma": "module/header",
+      "node": "7068:4374",
+      "wide": true,
+      "bleed": true
+    },
+    {
+      "name": "Footer",
+      "level": "Modules",
+      "figma": "module/footer",
+      "node": "7069:5307",
+      "wide": true,
+      "bleed": true
+    },
+    {
+      "name": "Tabs",
+      "level": "Modules",
+      "figma": "module/tabs, bloc/tab",
+      "node": "7042:2750",
+      "notes": [
+        "Flèches gauche et droite pour changer d’onglet."
+      ],
+      "wide": true
+    },
+    {
+      "name": "Toc",
+      "level": "Modules",
+      "figma": "module/toc",
+      "node": "7042:2783",
+      "notes": [
+        "activeHref vient du parent : mettez-le à jour au défilement si besoin."
+      ],
+      "wide": true
+    },
+    {
+      "name": "Hero",
+      "level": "Modules",
+      "figma": "module/hero",
+      "node": "7019:1467",
+      "wide": true
+    },
+    {
+      "name": "ImageText",
+      "level": "Modules",
+      "figma": "module/image-text",
+      "node": "7019:1525",
+      "wide": true
+    },
+    {
+      "name": "CtaBanner",
+      "level": "Modules",
+      "figma": "module/cta-banner",
+      "node": "7095:10738",
+      "notes": [
+        "En image-bg, choisissez une photo claire et vide à gauche : le texte se pose directement dessus."
+      ],
+      "wide": true,
+      "bleed": true
+    },
+    {
+      "name": "Steps",
+      "level": "Modules",
+      "figma": "module/steps",
+      "node": "7018:1630",
+      "wide": true
+    },
+    {
+      "name": "Features",
+      "level": "Modules",
+      "figma": "module/features",
+      "node": "7018:1586",
+      "wide": true
+    },
+    {
+      "name": "Bullets",
+      "level": "Modules",
+      "figma": "module/bullets",
+      "node": "7018:1507",
+      "wide": true
+    },
+    {
+      "name": "MapView",
+      "level": "Modules",
+      "figma": "module/map",
+      "node": "7092:10532",
+      "notes": [
+        "Image fixe de Paris, exportée de Figma. Remplacez-la par une vraie carte avant la mise en ligne."
+      ],
+      "wide": true
+    },
+    {
+      "name": "MapText",
+      "level": "Modules",
+      "figma": "module/map-text",
+      "node": "7019:1582",
+      "wide": true
+    },
+    {
+      "name": "Carousel",
+      "level": "Modules",
+      "figma": "module/carousel",
+      "node": "7042:3158",
+      "notes": [
+        "Défilement natif : le doigt, la molette et les flèches du clavier fonctionnent."
+      ],
+      "wide": true
+    },
+    {
+      "name": "CatalogFilter",
+      "level": "Modules",
+      "figma": "module/catalog-filter",
+      "node": "7025:1735",
+      "wide": true
+    },
+    {
+      "name": "ProductInfo",
+      "level": "Modules",
+      "figma": "module/product-info",
+      "node": "7182:10896",
+      "wide": true
+    },
+    {
+      "name": "Cart",
+      "level": "Modules",
+      "figma": "module/cart",
+      "node": "7042:2967",
+      "notes": [
+        "Les totaux sont calculés par l’application, jamais par le composant."
+      ],
+      "wide": true
+    },
+    {
+      "name": "OrderSummary",
+      "level": "Modules",
+      "figma": "module/order-summary",
+      "node": "7026:1783",
+      "wide": true
+    },
+    {
+      "name": "AuthForm",
+      "level": "Modules",
+      "figma": "module/auth",
+      "node": "7201:30092",
+      "wide": true
+    },
+    {
+      "name": "ContactForm",
+      "level": "Modules",
+      "figma": "module/form",
+      "node": "7022:1743",
+      "notes": [
+        "La validation reste à l’application, qui renvoie les messages dans errors."
+      ],
+      "wide": true
+    },
+    {
+      "name": "Newsletter",
+      "level": "Modules",
+      "figma": "module/newsletter",
+      "node": "7022:1619",
+      "wide": true
+    },
+    {
+      "name": "Faq",
+      "level": "Modules",
+      "figma": "module/faq",
+      "node": "7053:3203",
+      "wide": true
+    },
+    {
+      "name": "StateMessage",
+      "level": "Modules",
+      "figma": "module/state-message",
+      "node": "7021:1527",
+      "wide": true
+    },
+    {
+      "name": "Modal",
+      "level": "Modules",
+      "figma": "module/modal",
+      "node": "7089:10015",
+      "notes": [
+        "Repose sur <dialog> : le focus reste dans la fenêtre et revient au bouton à la fermeture."
+      ],
+      "minHeight": 640
+    },
+    {
+      "name": "Popup",
+      "level": "Modules",
+      "figma": "module/popup",
+      "node": "7090:10748",
+      "wide": true
+    },
+    {
+      "name": "TodoList",
+      "level": "Modules",
+      "figma": "module/todo-list",
+      "node": "7030:2307",
+      "wide": true
+    },
+    {
+      "name": "ImageUpload",
+      "level": "Modules",
+      "figma": "module/image-upload",
+      "node": "7033:2342",
+      "wide": true
+    }
+  ]
+}

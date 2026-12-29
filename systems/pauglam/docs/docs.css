@@ -1,0 +1,56 @@
+@import '../src/styles/index.css';
+@source './';
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-padding-top: 88px;
+}
+
+body {
+  background: var(--background-surface);
+  overflow-x: clip;
+}
+
+/* Textes des guides */
+.prose {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+  max-width: 720px;
+}
+.prose ul,
+.prose ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+  padding-left: 20px;
+  list-style: disc;
+}
+.prose ol {
+  list-style: decimal;
+}
+.prose a {
+  color: var(--text-link);
+  font-weight: 700;
+  text-decoration: underline;
+}
+:not(pre) > code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--brand-pink-bubblegum-50);
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  overflow-wrap: anywhere;
+}
+pre {
+  overflow-x: auto;
+  padding: var(--gap-md);
+  border-radius: var(--radius-md);
+  background: var(--background-inverse);
+  color: var(--text-inverse);
+  font: 14px/22px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  tab-size: 2;
+}

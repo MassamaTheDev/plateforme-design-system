@@ -1,0 +1,275 @@
+/* Pont entre les variables Figma (tokens.css) et les classes Tailwind.
+   Exemple : la variable background/brand devient la classe bg-brand. */
+
+@theme inline reference {
+  /* On retire les valeurs par défaut de Tailwind : seules celles de Pauglam restent. */
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --text-*: initial;
+  --font-*: initial;
+  --font-weight-*: initial;
+  --breakpoint-*: initial;
+  --container-*: initial;
+
+  /* Un seul seuil : les maquettes n'existent qu'en Mobile (390) et Desktop (1440). */
+  --breakpoint-desktop: 64rem;
+
+  /* Primitives de marque */
+  --color-pink-bubblegum: var(--brand-pink-bubblegum);
+  --color-pink-light: var(--brand-pink-light);
+  --color-teal-mint: var(--brand-teal-mint);
+  --color-orange-soft: var(--brand-orange-soft);
+  --color-cream-soft: var(--brand-cream-soft);
+  --color-pink-950: var(--brand-pink-bubblegum-950);
+  --color-pink-900: var(--brand-pink-bubblegum-900);
+  --color-pink-800: var(--brand-pink-bubblegum-800);
+  --color-pink-700: var(--brand-pink-bubblegum-700);
+  --color-pink-600: var(--brand-pink-bubblegum-600);
+  --color-pink-400: var(--brand-pink-bubblegum-400);
+  --color-pink-300: var(--brand-pink-bubblegum-300);
+  --color-pink-200: var(--brand-pink-bubblegum-200);
+  --color-pink-100: var(--brand-pink-bubblegum-100);
+  --color-pink-50: var(--brand-pink-bubblegum-50);
+  --color-night-blue: var(--neutral-night-blue);
+  --color-white: var(--neutral-white);
+  --color-neutral-50: var(--neutral-50);
+  --color-neutral-200: var(--neutral-200);
+  --color-neutral-300: var(--neutral-300);
+  --color-neutral-500: var(--neutral-grey);
+  --color-neutral-800: var(--neutral-grey-dark);
+  --color-error: var(--feedback-error);
+  --color-success: var(--feedback-success);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Sémantique : bg-page, bg-surface, text-primary, border-default... */
+  --background-color-page: var(--background-page);
+  --background-color-surface: var(--background-surface);
+  --background-color-inverse: var(--background-inverse);
+  --background-color-brand: var(--background-brand);
+  --background-color-accent: var(--background-accent);
+  --text-color-primary: var(--text-primary);
+  --text-color-secondary: var(--text-secondary);
+  --text-color-inverse: var(--text-inverse);
+  --text-color-brand: var(--text-brand);
+  --text-color-link: var(--text-link);
+  --border-color-default: var(--border-default);
+  --border-color-strong: var(--border-strong);
+  --border-color-focus: var(--border-focus);
+
+  /* Espacements : gap-md, p-card, px-page-x... */
+  --spacing: 4px;
+  --spacing-2xs: var(--gap-2xs);
+  --spacing-xs: var(--gap-xs);
+  --spacing-sm: var(--gap-sm);
+  --spacing-md: var(--gap-md);
+  --spacing-lg: var(--gap-lg);
+  --spacing-xl: var(--gap-xl);
+  --spacing-2xl: var(--gap-2xl);
+  --spacing-3xl: var(--gap-3xl);
+  --spacing-card: var(--padding-card);
+  /* « panel » et non « block », qui entrerait en conflit avec la classe inline-block */
+  --spacing-panel: var(--padding-block);
+  /* 120 px sur 1440 : la marge suit la largeur entre 1024 et 1440 */
+  --spacing-page-x: min(var(--padding-page-x), 8.333vw);
+  --spacing-section-y: var(--margin-section-y);
+
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+
+  --font-display: var(--font-family-display);
+  --font-body: var(--font-family-body);
+}
+
+/* Anneau de focus composé avec les ombres des boutons (voir :focus-visible plus bas). */
+@property --pg-ring {
+  syntax: '*';
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+/* Styles de texte Figma : une classe = famille + taille + interligne + graisse. */
+@utility type-h1 {
+  font: var(--font-weight-semibold) var(--font-size-h1) / var(--font-line-height-h1) var(--font-family-display);
+  letter-spacing: var(--font-letter-spacing-heading);
+}
+@utility type-h2 {
+  font: var(--font-weight-semibold) var(--font-size-h2) / var(--font-line-height-h2) var(--font-family-display);
+  letter-spacing: var(--font-letter-spacing-heading);
+}
+@utility type-h3 {
+  font: var(--font-weight-medium) var(--font-size-h3) / var(--font-line-height-h3) var(--font-family-display);
+  letter-spacing: var(--font-letter-spacing-heading);
+}
+@utility type-nav {
+  font: var(--font-weight-semibold) var(--font-size-h4) / 1.2 var(--font-family-display);
+}
+@utility type-body {
+  font: var(--font-weight-regular) var(--font-size-body) / var(--font-line-height-body) var(--font-family-body);
+}
+@utility type-strong {
+  font: var(--font-weight-bold) var(--font-size-body) / var(--font-line-height-body) var(--font-family-body);
+}
+@utility type-small {
+  font: var(--font-weight-semibold) var(--font-size-small) / var(--font-line-height-small) var(--font-family-body);
+}
+@utility type-note {
+  font: italic var(--font-weight-regular) var(--font-size-small) / var(--font-line-height-small) var(--font-family-body);
+}
+@utility type-button {
+  /* --button-size et --button-style : réglages propres à chaque bouton */
+  font: var(--button-style, normal) var(--font-weight-extrabold) var(--button-size, var(--font-size-button)) / 1.2 var(--font-family-ui);
+}
+
+/* Ombres : toujours rosées (Pink Bubblegum 600), jamais grises. */
+@utility shadow-sm {
+  box-shadow: var(--pg-ring), 0 var(--effect-shadow-sm-y) var(--effect-shadow-sm-blur) color-mix(in srgb, var(--brand-pink-bubblegum-600) 10%, transparent);
+}
+@utility shadow-md {
+  box-shadow: var(--pg-ring), 0 var(--effect-shadow-md-y) var(--effect-shadow-md-blur) color-mix(in srgb, var(--brand-pink-bubblegum-600) 14%, transparent);
+}
+@utility shadow-lg {
+  box-shadow: var(--pg-ring), 0 var(--effect-shadow-lg-y) var(--effect-shadow-lg-blur) color-mix(in srgb, var(--brand-pink-bubblegum-600) 18%, transparent);
+}
+@utility shadow-offset {
+  box-shadow: var(--pg-ring), var(--effect-shadow-offset-x) var(--effect-shadow-offset-y) 0 var(--brand-pink-bubblegum);
+}
+@utility shadow-inner {
+  box-shadow: var(--pg-ring), var(--pg-inner);
+}
+
+@utility bg-bonbon {
+  background-image: linear-gradient(135deg, var(--brand-pink-light), var(--brand-pink-bubblegum));
+}
+@utility bg-glossy {
+  background-image: linear-gradient(135deg, var(--brand-pink-bubblegum), var(--brand-orange-soft));
+}
+
+/* La « lèvre » : l'épaisseur colorée sous les boutons. Ombre interne plutôt que bordure,
+   pour ne pas décaler le texte. Réglages : --lip (épaisseur) et --lip-color. */
+@utility lip {
+  box-shadow: var(--pg-ring), inset 0 calc(var(--lip) * -1) 0 var(--lip-color);
+}
+@utility lip-soft {
+  box-shadow: var(--pg-ring), inset 0 calc(var(--lip) * -1) 0 var(--lip-color), var(--pg-inner);
+}
+@utility lip-frame {
+  box-shadow: var(--pg-ring), inset 0 calc(var(--lip) * -1) 0 var(--lip-color), inset 0 0 0 2px var(--lip-color);
+}
+@utility lip-outline {
+  box-shadow: var(--pg-ring), inset 0 calc(var(--lip) * -1) 0 var(--lip-color), inset -2px 0 0 var(--lip-color), inset 0 0 0 1px var(--lip-color);
+}
+@utility lip-ring {
+  box-shadow: var(--pg-ring), inset -1px 1px 0 0 var(--lip-color), inset 0 0 0 1px var(--lip-color);
+}
+@utility lip-none {
+  box-shadow: var(--pg-ring);
+}
+
+@utility bg-pattern-bubbles {
+  background-image: url('../assets/patterns/bubbles.svg');
+  background-size: 640px;
+}
+@utility bg-pattern-mascot {
+  background-image: url('../assets/patterns/iconography.webp');
+  background-size: 480px;
+}
+
+/* Défilement horizontal sans barre visible (carrousels) */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  :root {
+    --pg-inner:
+      inset 0 var(--effect-shadow-inner-highlight-y) var(--effect-shadow-inner-highlight-blur) color-mix(in srgb, var(--neutral-white) 65%, transparent),
+      inset 0 var(--effect-shadow-inner-shade-y) var(--effect-shadow-inner-shade-blur) color-mix(in srgb, var(--brand-pink-bubblegum-600) 18%, transparent);
+  }
+
+  body {
+    color: var(--text-primary);
+    font: var(--font-weight-regular) var(--font-size-body) / var(--font-line-height-body) var(--font-family-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:not(:disabled),
+  [role='option'],
+  summary,
+  label:has(input:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  /* Double anneau : le rose du système, cerné de Night Blue pour rester visible sur fond clair. */
+  :where(a, button, summary, [tabindex], input[type='radio'], input[type='checkbox'], input[type='range']):focus-visible {
+    outline: var(--border-thick) solid var(--border-focus);
+    outline-offset: 2px;
+    --pg-ring: 0 0 0 6px var(--neutral-night-blue);
+    box-shadow: var(--pg-ring);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Curseurs natifs : la piste et le pouce ne se stylent qu'avec des pseudo-éléments. */
+@layer components {
+  .pg-range {
+    appearance: none;
+    height: 28px;
+    width: 100%;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .pg-range::-webkit-slider-runnable-track {
+    height: 28px;
+  }
+  .pg-range::-webkit-slider-thumb {
+    appearance: none;
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
+    border: var(--border-draw) solid var(--neutral-night-blue);
+    border-radius: 50%;
+    background: var(--background-surface);
+    pointer-events: auto;
+  }
+  .pg-range::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
+    border: var(--border-draw) solid var(--neutral-night-blue);
+    border-radius: 50%;
+    background: var(--background-surface);
+    pointer-events: auto;
+  }
+  .pg-range:active::-webkit-slider-thumb {
+    background: var(--brand-pink-bubblegum);
+  }
+  .pg-range:active::-moz-range-thumb {
+    background: var(--brand-pink-bubblegum);
+  }
+}
+
+@keyframes pg-steps {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,60 @@
+@import 'tailwindcss' source('./');
+@import '@fontsource-variable/big-shoulders';
+@import '@fontsource-variable/work-sans';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Valeurs reprises des variables « DS » du fichier Figma NEKKETSU - MY DESIGN SYSTEM */
+@theme {
+  --font-display: 'Big Shoulders Variable', Impact, sans-serif;
+  --font-sans: 'Work Sans Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-paper: #f4f4f0;
+  --color-mist: #e2e2e8;
+  --color-line: #ccccd7;
+  --color-ink: #09090f;
+  --color-muted: #66667d;
+  --color-brand: #ff5c1a;
+  --color-brand-dark: #dd5018;
+  --color-brand-soft: #f5e5db;
+  --color-link: #b04116;
+  --color-ok: #1f9a3c;
+  --color-ok-soft: #daf3de;
+  --color-warn-soft: #fbefc9;
+}
+
+@layer base {
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  pre {
+    font-variant-ligatures: none;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+  }
+}
+
+@utility title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+}
+@utility btn {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-inline: 20px;
+  border-radius: 8px;
+  font-weight: 500;
+}
