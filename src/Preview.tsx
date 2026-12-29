@@ -37,7 +37,7 @@ export function Preview({ slug, component, example, device = 'desktop' }: Previe
     <div ref={holder} className="w-full">
       {room > 0 && (
         <div className="mx-auto overflow-hidden bg-white" style={{ width: width * scale, height: height * scale }}>
-          <iframe ref={frame} loading="lazy" title={`${component.name}, ${example.title}, ${device === 'mobile' ? 'mobile' : 'ordinateur'}`}
+          <iframe ref={frame} loading="lazy" title={`${component.name}, ${example.title}, ${device}`}
             src={`systems/${slug}/preview.html#${[component.name, example.id, ...flags].join('/')}`}
             style={{ width, height, transform: `scale(${scale})`, transformOrigin: '0 0', border: 0 }} />
         </div>

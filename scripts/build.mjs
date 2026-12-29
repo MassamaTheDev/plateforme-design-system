@@ -29,17 +29,17 @@ function folder(dir, prefix, skip = []) {
 const readme = (s, tgz) =>
   `# ${s.name} ${s.version}\n\n` +
   (tgz
-    ? `| Dossier | Pour qui |
+    ? `| Folder | For whom |
 |---|---|
-| \`react/\` | Un développeur React : code source, exemples et tests |
-| \`html/\` | Un site sans React (WordPress, par exemple) : \`exemples/\`, \`assets/styles.css\` et les images |
-| \`tokens/\` | Couleurs, tailles et espacements, en CSS et en JSON |
-| \`${tgz}\` | Le paquet à installer : \`npm install ./${tgz}\` |
+| \`react/\` | A React developer: source code, examples and tests |
+| \`html/\` | A site without React (WordPress, for instance): \`exemples/\`, \`assets/styles.css\` and images |
+| \`tokens/\` | Colors, sizes and spacing, in CSS and JSON |
+| \`${tgz}\` | The package to install: \`npm install ./${tgz}\` |
 
-Les exemples HTML sont des photos des composants : l'apparence et les survols fonctionnent, pas les menus, onglets et formulaires, qui demandent du JavaScript.
-\`assets/styles.css\` remet à zéro les styles de base du navigateur. Sur un site existant, testez-le d'abord sur une page.
+The HTML examples are snapshots of the components: looks and hovers work, menus, tabs and forms do not, they need JavaScript.
+\`assets/styles.css\` resets the browser's base styles. On an existing site, try it on one page first.
 `
-    : 'Le design est prêt, le code arrive. Les images des composants sont dans `design/`.\n')
+    : 'The guideline images are in `design/`, the color variables in `tokens/`. The code comes later.\n')
 
 /** Aperçus, version HTML et paquet npm d'un design system dont au moins un composant est codé. */
 async function buildCode({ root, out, work, config, system, coded }) {
@@ -106,7 +106,7 @@ for (const slug of readdirSync('systems').filter((name) => existsSync(`systems/$
   const assets = tgz ? folder(join(out, 'assets'), 'html/assets') : {}
   const htmlKit = Object.entries(assets).flatMap(([name, content]) => (name.endsWith('.js') ? [] : [[name.replace('preview.css', 'styles.css'), content]]))
   const kit = {
-    'LISEZ-MOI.md': Buffer.from(readme(system, tgz)),
+    'README.md': Buffer.from(readme(system, tgz)),
     ...(tgz && { ...folder(root, 'react', ['node_modules', 'dist', 'docs-dist', 'design']), [tgz]: readFileSync(join(out, 'downloads', tgz)) }),
     ...pages,
     ...Object.fromEntries(htmlKit),
@@ -118,7 +118,7 @@ for (const slug of readdirSync('systems').filter((name) => existsSync(`systems/$
 
   const downloads = { zip, tgz, tokens: Object.keys(tokens) }
   writeFileSync(join(out, 'data.json'), JSON.stringify({ slug, ...system, downloads }))
-  index.push({ slug, name: system.name, summary: system.summary, version: system.version, cover: system.cover, components: system.components.length })
+  index.push({ slug, name: system.name, summary: system.summary, version: system.version, cover: system.cover, components: system.components.length, pages: system.guide.length })
   console.log(`${system.name} : ${coded.length} composants codés sur ${system.components.length}, ${zip}`)
 }
 writeFileSync(join(output, 'index.json'), JSON.stringify(index))

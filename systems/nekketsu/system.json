@@ -1,0 +1,1176 @@
+{
+ "name": "Nekketsu Hane",
+ "version": "0.1.0",
+ "summary": "The system behind the portfolio of Nekketsu Hane, a site you explore like a desk.",
+ "figma": "https://www.figma.com/design/Z6tc8UkyGjJJdo1auRlL2k/NEKKETSU---MY-KIT",
+ "tokens": "tokens/tokens.json",
+ "tokensCss": "tokens/tokens.css",
+ "components": [],
+ "guide": [
+  {
+   "group": "Introduction",
+   "title": "Introduction",
+   "lead": "The system behind the portfolio of Nekketsu Hane, a site you explore like a desk. Foundations, components, patterns and one template, in dark and light.",
+   "blocks": [
+    {
+     "type": "cards",
+     "title": "What is inside",
+     "note": "Four layers, each building on the previous one.",
+     "items": [
+      {
+       "title": "Foundations",
+       "text": "Breakpoints, color, typography, icons, spacing, radius and glass."
+      },
+      {
+       "title": "Components",
+       "text": "246 components in total: 114 atoms, 77 icon sets, 34 blocs and 21 modules."
+      },
+      {
+       "title": "Patterns and template",
+       "text": "The dock, the menu bar and the desk that holds them."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "intro-usage-1.jpg",
+       "caption": "Start with the foundations, then build up"
+      },
+      {
+       "image": "intro-usage-2.jpg",
+       "caption": "Reuse a component of the library"
+      },
+      {
+       "image": "intro-usage-3.jpg",
+       "caption": "Don't duplicate a component to tweak it"
+      },
+      {
+       "image": "intro-usage-4.jpg",
+       "caption": "Don't redraw a component that exists"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Breakpoints",
+   "lead": "Two sizes are drawn: desktop at 1440 px and mobile at 390 px. The size in between is not drawn yet.",
+   "blocks": [
+    {
+     "type": "cards",
+     "title": "Breakpoint Overview",
+     "note": "The same components, arranged for the screen.",
+     "items": [
+      {
+       "title": "Desktop",
+       "meta": "1440 px",
+       "text": "The desk. Free windows, full menu bar, medium dock."
+      },
+      {
+       "title": "Tablet",
+       "meta": "To define",
+       "text": "No screen in the mockup. Decide which layout it takes before the build."
+      },
+      {
+       "title": "Mobile",
+       "meta": "390 px",
+       "text": "One window at a time, 366 px wide. Small dock, short menu bar."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "breakpoints-usage-1.jpg",
+       "caption": "Give the window the full width on mobile"
+      },
+      {
+       "image": "breakpoints-usage-2.jpg",
+       "caption": "Keep the way to the simple version on both sizes"
+      },
+      {
+       "image": "breakpoints-usage-3.jpg",
+       "caption": "Don't shrink a desktop window to fit a phone"
+      },
+      {
+       "image": "breakpoints-usage-4.jpg",
+       "caption": "Don't stack two windows on mobile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Color",
+   "lead": "One brand palette, then 33 roles that change with the mode. A component never holds a raw color: it reads a role.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "title": "Brand Palette",
+     "note": "The seven colors of the brand. Yellow is the highlight.",
+     "items": [
+      {
+       "name": "Primary",
+       "value": "#2b2b2b",
+       "use": "Dark surfaces, text"
+      },
+      {
+       "name": "Accent",
+       "value": "#fdc621",
+       "use": "Highlight"
+      },
+      {
+       "name": "Accent 2",
+       "value": "#5e3f70",
+       "use": "Second accent"
+      },
+      {
+       "name": "Surface light",
+       "value": "#ffffff",
+       "use": "Light surface"
+      },
+      {
+       "name": "Text light",
+       "value": "#f8f8ff",
+       "use": "Text on dark"
+      },
+      {
+       "name": "Text dark",
+       "value": "#0b021e",
+       "use": "Text on light"
+      },
+      {
+       "name": "Line",
+       "value": "#ddddde",
+       "use": "Borders"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Text and Lines",
+     "note": "The percentage is the opacity.",
+     "head": [
+      "Token",
+      "Dark",
+      "Light"
+     ],
+     "rows": [
+      [
+       "fg",
+       "#ffffff",
+       "#1d1d1f"
+      ],
+      [
+       "fg-soft",
+       "#cfcfd5",
+       "#47474d"
+      ],
+      [
+       "solid",
+       "#1c1c1e",
+       "#ffffff"
+      ],
+      [
+       "link",
+       "#8cc0ff",
+       "#0a5fd0"
+      ],
+      [
+       "ink",
+       "#1d1d1f",
+       "#1d1d1f"
+      ],
+      [
+       "ink-soft",
+       "#5b5b60",
+       "#5b5b60"
+      ],
+      [
+       "line",
+       "#ffffff 15%",
+       "#000000 14%"
+      ],
+      [
+       "divider",
+       "#ffffff 35%",
+       "#1d1d1f 35%"
+      ],
+      [
+       "card-edge",
+       "#3a3a43",
+       "#bebecd"
+      ],
+      [
+       "glass-edge",
+       "#ffffff 20%",
+       "#ffffff 75%"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Surfaces",
+     "note": "From the wallpaper up to the field.",
+     "head": [
+      "Token",
+      "Dark",
+      "Light"
+     ],
+     "rows": [
+      [
+       "card",
+       "#17171a",
+       "#f4f4f5"
+      ],
+      [
+       "chip",
+       "#232328",
+       "#eaeaee"
+      ],
+      [
+       "tint-1",
+       "#ffffff 7%",
+       "#1d1d1f 7%"
+      ],
+      [
+       "tint-2",
+       "#ffffff 14%",
+       "#1d1d1f 14%"
+      ],
+      [
+       "sheet",
+       "#1c1c1e 55%",
+       "#ffffff 55%"
+      ],
+      [
+       "menu",
+       "#1c1c1e 92%",
+       "#ffffff 92%"
+      ],
+      [
+       "bar",
+       "#000000 45%",
+       "#b9bec8 45%"
+      ],
+      [
+       "window",
+       "#ffffff",
+       "#ffffff"
+      ],
+      [
+       "black",
+       "#000000",
+       "#000000"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Glass and Veils",
+     "note": "The percentage is the opacity over what is behind.",
+     "head": [
+      "Token",
+      "Dark",
+      "Light"
+     ],
+     "rows": [
+      [
+       "glass-window",
+       "#1c1c20 77%",
+       "#f8f9fb 80%"
+      ],
+      [
+       "glass-thin",
+       "#ffffff 14%",
+       "#ffffff 44%"
+      ],
+      [
+       "glass-page",
+       "#0e0e10 60%",
+       "#f0f1f4 76%"
+      ],
+      [
+       "notification",
+       "#1c1c1e 72%",
+       "#ffffff 72%"
+      ],
+      [
+       "notification-back",
+       "#1c1c1e 50%",
+       "#ffffff 50%"
+      ],
+      [
+       "scrim-strong",
+       "#000000 86%",
+       "#000000 86%"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Action and Status",
+     "note": "Blue acts, yellow highlights, the rest informs.",
+     "head": [
+      "Token",
+      "Dark",
+      "Light"
+     ],
+     "rows": [
+      [
+       "action",
+       "#0a6cff",
+       "#0a6cff"
+      ],
+      [
+       "sun",
+       "#ffcc2f",
+       "#ffcc2f"
+      ],
+      [
+       "note",
+       "#ffe08f",
+       "#ffe08f"
+      ],
+      [
+       "tint-blue",
+       "#cfe3fb",
+       "#cfe3fb"
+      ],
+      [
+       "online",
+       "#61c554",
+       "#61c554"
+      ],
+      [
+       "minimize",
+       "#f4bf4f",
+       "#f4bf4f"
+      ],
+      [
+       "close",
+       "#ec6a5e",
+       "#ec6a5e"
+      ],
+      [
+       "pin",
+       "#e0443a",
+       "#e0443a"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Contrast",
+     "note": "WCAG AA asks 4.5 : 1 for text.",
+     "head": [
+      "Text on surface",
+      "Dark",
+      "Light"
+     ],
+     "rows": [
+      [
+       "fg on card",
+       "17.9 : 1, pass",
+       "15.3 : 1, pass"
+      ],
+      [
+       "fg-soft on card",
+       "11.5 : 1, pass",
+       "8.4 : 1, pass"
+      ],
+      [
+       "fg-soft on chip",
+       "10.1 : 1, pass",
+       "7.7 : 1, pass"
+      ],
+      [
+       "link on page",
+       "10.4 : 1, pass",
+       "4.5 : 1, pass"
+      ],
+      [
+       "solid on fg",
+       "17.0 : 1, pass",
+       "16.8 : 1, pass"
+      ],
+      [
+       "ink on sun",
+       "11.2 : 1, pass",
+       "11.2 : 1, pass"
+      ],
+      [
+       "ink on note",
+       "13.1 : 1, pass",
+       "13.1 : 1, pass"
+      ],
+      [
+       "ink-soft on note",
+       "5.2 : 1, pass",
+       "5.2 : 1, pass"
+      ],
+      [
+       "window on action",
+       "4.6 : 1, pass",
+       "4.6 : 1, pass"
+      ],
+      [
+       "window on select",
+       "6.3 : 1, pass",
+       "6.3 : 1, pass"
+      ]
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "color-usage-1.jpg",
+       "caption": "Keep yellow for one highlight per view"
+      },
+      {
+       "image": "color-usage-2.jpg",
+       "caption": "Use blue for the action that opens a link, and for focus"
+      },
+      {
+       "image": "color-usage-3.jpg",
+       "caption": "Don't put white text on yellow"
+      },
+      {
+       "image": "color-usage-4.jpg",
+       "caption": "Don't use the red of the pin for an action"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Typography",
+   "lead": "Inter draws the interface, JetBrains Mono marks labels and code.",
+   "blocks": [
+    {
+     "type": "cards",
+     "title": "Typefaces",
+     "note": "Two families, both free.",
+     "items": [
+      {
+       "title": "Inter",
+       "meta": "Aa 0123456789",
+       "text": "Regular 400, Medium 500, Semi Bold 600, Bold 700, Black 900."
+      },
+      {
+       "title": "JetBrains Mono",
+       "meta": "Aa 0123456789",
+       "text": "Regular 400, Bold 700."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Site Scale",
+     "note": "10 styles for windows, cards and menus.",
+     "head": [
+      "Style",
+      "Size",
+      "Weight",
+      "Line height"
+     ],
+     "rows": [
+      [
+       "Site/Title",
+       "24 px",
+       "Bold 700",
+       "120%"
+      ],
+      [
+       "Site/Subhead",
+       "18 px",
+       "Medium 500",
+       "130%"
+      ],
+      [
+       "Site/Body Strong",
+       "16 px",
+       "Semi Bold 600",
+       "130%"
+      ],
+      [
+       "Site/Body Medium",
+       "16 px",
+       "Medium 500",
+       "140%"
+      ],
+      [
+       "Site/Body",
+       "16 px",
+       "Regular 400",
+       "150%"
+      ],
+      [
+       "Site/Small Strong",
+       "14 px",
+       "Semi Bold 600",
+       "130%"
+      ],
+      [
+       "Site/Small",
+       "14 px",
+       "Regular 400",
+       "140%"
+      ],
+      [
+       "Site/Caption",
+       "13 px",
+       "Medium 500",
+       "120%"
+      ],
+      [
+       "Site/Caption Strong",
+       "13 px",
+       "Bold 700",
+       "120%"
+      ],
+      [
+       "Site/Micro",
+       "11 px",
+       "Semi Bold 600",
+       "140%"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Large Sizes",
+     "note": "The clock and the name are drawn directly on the screens.",
+     "images": [
+      "type-large-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "type-usage-1.jpg",
+       "caption": "Separate title and text with weight first"
+      },
+      {
+       "image": "type-usage-2.jpg",
+       "caption": "Keep reading text at 14 px or more"
+      },
+      {
+       "image": "type-usage-3.jpg",
+       "caption": "Don't use the size of the clock inside a window"
+      },
+      {
+       "image": "type-usage-4.jpg",
+       "caption": "Don't set a paragraph in JetBrains Mono"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Iconography",
+   "lead": "Outlined glyphs on a 24 px grid, 1.6 px stroke, round ends. Applications keep their own icons.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Glyphs",
+     "note": "41 glyphs for the interface of the site.",
+     "images": [
+      "glyphs-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Networks",
+     "note": "5 filled marks, for the menu bar and the simple version.",
+     "images": [
+      "networks-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Dock Applications",
+     "note": "The icons of the dock, light then dark.",
+     "images": [
+      "dock-icons-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Software",
+     "note": "The tools shown in Applications.",
+     "images": [
+      "software-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "icons-usage-1.jpg",
+       "caption": "Give each glyph a word, or a text for screen readers"
+      },
+      {
+       "image": "icons-usage-2.jpg",
+       "caption": "Keep the real icon for an application"
+      },
+      {
+       "image": "icons-usage-3.jpg",
+       "caption": "Don't mix outlined glyphs with filled ones"
+      },
+      {
+       "image": "icons-usage-4.jpg",
+       "caption": "Don't redraw an application icon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Spacing",
+   "lead": "Ten steps, measured on the components. Small steps inside a control, large ones around a block.",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Spacing Scale",
+     "note": "Measured values. They are not variables in the library yet.",
+     "head": [
+      "Step",
+      "Used for"
+     ],
+     "rows": [
+      [
+       "4 px",
+       "Menu, photo grid"
+      ],
+      [
+       "6 px",
+       "Lists, small chips"
+      ],
+      [
+       "8 px",
+       "Icon and label"
+      ],
+      [
+       "10 px",
+       "Dock, status card"
+      ],
+      [
+       "12 px",
+       "Blocks in a card"
+      ],
+      [
+       "14 px",
+       "Field, notification"
+      ],
+      [
+       "16 px",
+       "List column, item"
+      ],
+      [
+       "20 px",
+       "Side of a window"
+      ],
+      [
+       "24 px",
+       "Card padding"
+      ],
+      [
+       "32 px",
+       "Text sheet"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Spacing Application",
+     "note": "24 around the card, 12 between its blocks.",
+     "images": [
+      "spacing-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "spacing-usage-1.jpg",
+       "caption": "Use 24 around a card and 12 between its blocks"
+      },
+      {
+       "image": "spacing-usage-2.jpg",
+       "caption": "Use 8 between an icon and its label"
+      },
+      {
+       "image": "spacing-usage-3.jpg",
+       "caption": "Don't type a value that is not in the scale"
+      },
+      {
+       "image": "spacing-usage-4.jpg",
+       "caption": "Don't fill a window to the edge"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Foundations",
+   "title": "Radius, Borders and Glass",
+   "lead": "The radius tells the size of an object. Glass tells that it floats over the desk.",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Radius",
+     "note": "Five values, by size of object.",
+     "head": [
+      "Radius",
+      "Used for"
+     ],
+     "rows": [
+      [
+       "8 px",
+       "Row, tab"
+      ],
+      [
+       "12 px",
+       "Button, field"
+      ],
+      [
+       "22 px",
+       "Window, card"
+      ],
+      [
+       "24 px",
+       "Dock"
+      ],
+      [
+       "999 px",
+       "Chip, toggle"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Border",
+     "note": "1 px at rest, 2 px for focus, in the action color.",
+     "images": [
+      "border-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Glass",
+     "note": "Fill, blur, border and shadow go together.",
+     "images": [
+      "glass-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "radius-usage-1.jpg",
+       "caption": "Give a control inside a card a smaller radius"
+      },
+      {
+       "image": "radius-usage-2.jpg",
+       "caption": "Place glass over the wallpaper or an image"
+      },
+      {
+       "image": "radius-usage-3.jpg",
+       "caption": "Don't put glass on glass"
+      },
+      {
+       "image": "radius-usage-4.jpg",
+       "caption": "Don't mix square and round corners in a group"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Components",
+   "title": "Atoms",
+   "lead": "The smallest pieces. Each one reads its colors from the mode, dark on the left, light on the right.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Buttons",
+     "note": "Primary, soft, action, light and outline.",
+     "images": [
+      "buttons-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Chips",
+     "note": "Tags, filters, project type and caption.",
+     "images": [
+      "chips-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Toggles",
+     "note": "Language, theme, switch and choice.",
+     "images": [
+      "toggles-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Call to Action",
+     "note": "For the large links of the site.",
+     "images": [
+      "cta-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Window Controls",
+     "note": "Close, minimize, enlarge.",
+     "images": [
+      "controls-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "atoms-usage-1.jpg",
+       "caption": "Keep one primary button per window"
+      },
+      {
+       "image": "atoms-usage-2.jpg",
+       "caption": "Use action for a link that leaves the desk"
+      },
+      {
+       "image": "atoms-usage-3.jpg",
+       "caption": "Don't place two primary buttons side by side"
+      },
+      {
+       "image": "atoms-usage-4.jpg",
+       "caption": "Don't use a chip as a button"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Components",
+   "title": "Molecules",
+   "lead": "Atoms put together for one job: write, choose, read or be told.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Field",
+     "note": "Empty, focus, filled and long text. Error is not drawn in the library.",
+     "images": [
+      "field-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "List Rows",
+     "note": "Note, Finder row and contact.",
+     "images": [
+      "rows-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Menu",
+     "note": "Opens under the menu bar.",
+     "images": [
+      "menu-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Notification",
+     "note": "Closed stack, then open.",
+     "images": [
+      "notification-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Status and Player",
+     "note": "Bottom left and bottom right of the desk.",
+     "images": [
+      "status-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Projects",
+     "note": "A folder or a project on the desk.",
+     "images": [
+      "projects-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Post-it",
+     "note": "Paper objects keep the same color in both modes.",
+     "images": [
+      "postit-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "molecules-usage-1.jpg",
+       "caption": "Keep the label above the field"
+      },
+      {
+       "image": "molecules-usage-2.jpg",
+       "caption": "Mark the open row with a fill and a bolder text"
+      },
+      {
+       "image": "molecules-usage-3.jpg",
+       "caption": "Don't show more than three notifications"
+      },
+      {
+       "image": "molecules-usage-4.jpg",
+       "caption": "Don't use the placeholder as the only label"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Components",
+   "title": "Windows and Cards",
+   "lead": "A window opens on the desk. A card holds the same content in the simple version.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Window Shell",
+     "note": "Title in the center, two controls, glass, radius 22.",
+     "images": [
+      "window-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Project",
+     "note": "The gallery on the left, the story on the right.",
+     "images": [
+      "project-1.jpg",
+      "project-2.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Notes and Finder",
+     "note": "A list on the left, the content on the right.",
+     "images": [
+      "notes-1.jpg",
+      "notes-2.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "About",
+     "note": "The only window that takes the full page.",
+     "images": [
+      "about-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Cards",
+     "note": "The simple version, one card per subject.",
+     "images": [
+      "cards-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "windows-usage-1.jpg",
+       "caption": "Start every window from the window bar"
+      },
+      {
+       "image": "windows-usage-2.jpg",
+       "caption": "Let a card open in full"
+      },
+      {
+       "image": "windows-usage-3.jpg",
+       "caption": "Don't write a title twice"
+      },
+      {
+       "image": "windows-usage-4.jpg",
+       "caption": "Don't open a window over the dock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Patterns",
+   "title": "Dock",
+   "lead": "Eight apps, always at the bottom. It is the main navigation of the desk.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Overview",
+     "note": "Medium on desktop, small on mobile.",
+     "images": [
+      "dock-1.jpg",
+      "dock-2.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "dock-usage-1.jpg",
+       "caption": "Separate the tools from the contacts with a line"
+      },
+      {
+       "image": "dock-usage-2.jpg",
+       "caption": "Use the small dock on mobile"
+      },
+      {
+       "image": "dock-usage-3.jpg",
+       "caption": "Don't add a ninth app"
+      },
+      {
+       "image": "dock-usage-4.jpg",
+       "caption": "Don't hide the dock behind a window"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Patterns",
+   "title": "Menu Bar",
+   "lead": "28 px at the top. It keeps two exits in sight: the simple version and the contact.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Overview",
+     "note": "Desktop, then mobile.",
+     "images": [
+      "menubar-1.jpg",
+      "menubar-2.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "menubar-usage-1.jpg",
+       "caption": "Keep Simple version visible at all times"
+      },
+      {
+       "image": "menubar-usage-2.jpg",
+       "caption": "Put language and theme side by side"
+      },
+      {
+       "image": "menubar-usage-3.jpg",
+       "caption": "Don't add a second contact link"
+      },
+      {
+       "image": "menubar-usage-4.jpg",
+       "caption": "Don't let the menu wrap on two lines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Templates",
+   "title": "Desk",
+   "lead": "The template of the site: menu bar, wallpaper with the name, projects, dock, status and player.",
+   "blocks": [
+    {
+     "type": "figure",
+     "title": "Template",
+     "note": "Desktop, 1440 by 900 px. Screens of the mockup.",
+     "images": [
+      "desk-1.jpg",
+      "desk-2.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Lock Screen and Simple Version",
+     "note": "The first screen, then the way out.",
+     "images": [
+      "lock-1.jpg"
+     ]
+    },
+    {
+     "type": "figure",
+     "title": "Mobile",
+     "note": "390 by 844 px.",
+     "images": [
+      "mobile-1.jpg"
+     ]
+    },
+    {
+     "type": "usage",
+     "title": "Usage Guidelines",
+     "note": "Two things to do, two to avoid.",
+     "items": [
+      {
+       "image": "desk-usage-1.jpg",
+       "caption": "Leave the name readable, projects go around it"
+      },
+      {
+       "image": "desk-usage-2.jpg",
+       "caption": "Keep the corners for status, player and notifications"
+      },
+      {
+       "image": "desk-usage-3.jpg",
+       "caption": "Don't open the site with a window in front of the name"
+      },
+      {
+       "image": "desk-usage-4.jpg",
+       "caption": "Don't add a second portrait to the desk"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-export function CopyButton({ text, label = 'Copier', className = '' }: { text: string; label?: string; className?: string }) {
+export function CopyButton({ text, label = 'Copy', className = '' }: { text: string; label?: string; className?: string }) {
   const [state, setState] = useState<'idle' | 'done' | 'failed'>('idle')
   const copy = async () => {
     try {
@@ -13,7 +13,7 @@ export function CopyButton({ text, label = 'Copier', className = '' }: { text: s
   }
   return (
     <button type="button" onClick={copy} className={className}>
-      <span aria-live="polite">{{ idle: label, done: 'Copié', failed: 'Copie refusée' }[state]}</span>
+      <span aria-live="polite">{{ idle: label, done: 'Copied', failed: 'Copy refused' }[state]}</span>
     </button>
   )
 }
@@ -23,7 +23,7 @@ export function Code({ tabs }: { tabs: { label: string; code: string }[] }) {
   const [current, setCurrent] = useState(0)
   const { code } = tabs[current] ?? tabs[0]
   return (
-    <div className="overflow-hidden rounded-lg bg-ink text-paper">
+    <div className="overflow-hidden rounded-lg bg-inverse text-paper">
       <div className="flex items-center justify-between gap-4 border-b border-white/15 pr-2 pl-2">
         <div className="flex min-w-0 overflow-x-auto">
           {tabs.map((tab, i) => (

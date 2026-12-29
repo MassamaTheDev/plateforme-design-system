@@ -9,10 +9,10 @@ export function summary(system: Pick<System, 'name' | 'version'>, names: string[
   const changes = names.filter((n) => opinions[n]?.ok === false)
   const approved = names.filter((n) => opinions[n]?.ok)
   return [
-    `Retour sur le design system ${system.name}, version ${system.version}`,
-    changes.length ? `\nÀ modifier (${changes.length}) :\n${changes.map((n) => `- ${n} : ${opinions[n].note.trim() || 'à préciser'}`).join('\n')}` : '',
-    approved.length ? `\nValidés (${approved.length}) : ${approved.join(', ')}` : '',
-    `\nSans avis : ${names.length - changes.length - approved.length} sur ${names.length}`,
+    `Feedback on the ${system.name} design system, version ${system.version}`,
+    changes.length ? `\nTo change (${changes.length}):\n${changes.map((n) => `- ${n}: ${opinions[n].note.trim() || 'to be detailed'}`).join('\n')}` : '',
+    approved.length ? `\nApproved (${approved.length}): ${approved.join(', ')}` : '',
+    `\nNo answer: ${names.length - changes.length - approved.length} of ${names.length}`,
   ]
     .filter(Boolean)
     .join('\n')

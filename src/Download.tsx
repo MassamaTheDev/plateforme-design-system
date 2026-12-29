@@ -18,5 +18,5 @@ export function Download({ url, className, children }: { url: string; className?
       setFailed(true)
     }
   }
-  return <button type="button" onClick={save} className={className}>{failed ? 'Indisponible ici' : children}</button>
+  return <button type="button" onClick={save} className={className}>{failed ? 'Unavailable here' : children}</button>
 }

@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { readSystem, readTokens, splitExamples } from '../scripts/read-system.mjs'
 import { summary } from '../src/feedback.ts'
+import { navigation, pageId } from '../src/nav.ts'
 import { href, parseRoute } from '../src/route.ts'
 
 test('chaque exemple garde les imports du fichier', () => {
@@ -46,6 +47,12 @@ test('les adresses font un aller-retour', () => {
 
 test('le retour du client liste les changements puis les validations', () => {
   const text = summary({ name: 'X', version: '1' }, ['A', 'B', 'C', 'D'], { A: { ok: true, note: '' }, B: { ok: false, note: ' Plus grand ' }, C: { ok: false, note: '' } })
-  assert.match(text, /À modifier \(2\) :\n- B : Plus grand\n- C : à préciser/)
-  assert.match(text, /Validés \(1\) : A\n\nSans avis : 1 sur 4/)
+  assert.match(text, /To change \(2\):\n- B: Plus grand\n- C: to be detailed/)
+  assert.match(text, /Approved \(1\): A\n\nNo answer: 1 of 4/)
+})
+
+test('le menu range pages et composants, sans les groupes vides', () => {
+  const groups = navigation({ guide: [{ group: 'Introduction', title: 'Introduction' }, { group: 'Patterns', title: 'Menu Bar' }], tokens: [], components: [{ level: 'Atoms', name: 'Button' }] })
+  assert.deepEqual(groups.map((g) => [g.index, g.name, g.pages.map((p) => p.id), g.components.length]), [['02', 'Components', [], 1], ['03', 'Patterns', ['menubar'], 0]])
+  assert.equal(pageId('Radius, Borders and Glass'), 'radiusbordersandglass')
 })

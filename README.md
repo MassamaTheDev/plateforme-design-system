@@ -34,6 +34,8 @@ Un dossier par client dans `systems/`. Son nom sert d'adresse : minuscules et ch
 
 3. Lancer `npm install`, puis `npm run build`.
 
+Pages de règles (facultatif) : la liste `guide` de `system.json` ajoute des pages au menu (cartes, couleurs, tableaux, images posées dans `design/`). Voir `systems/nekketsu/system.json`.
+
 Réglages facultatifs d'un composant : `wide` (occupe toute la largeur), `bleed` (sans marge), `minHeight` (place pour un menu ou une fenêtre), `notes` (conseils).
 
 Le paquet du design system doit avoir un script `npm run build` qui crée `dist/`, comme celui de Pauglam.

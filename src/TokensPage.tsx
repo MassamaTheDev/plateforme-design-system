@@ -3,13 +3,13 @@ import { Download } from './Download'
 import type { System } from './types'
 import { PageHeader, Section } from './ui'
 
-const titles: Record<string, string> = { colors: 'Couleurs', typography: 'Typographie', layout: 'Mise en page', spacing: 'Espacements', components: 'Composants' }
+const titles: Record<string, string> = { colors: 'Colors', typography: 'Typography', layout: 'Layout', spacing: 'Spacing', components: 'Components' }
 
-export function TokensPage({ system }: { system: System }) {
+export function TokensPage({ system, index }: { system: System; index: string }) {
   return (
     <article className="flex flex-col gap-12">
-      <PageHeader index="02" title="Tokens">
-        <p>Les valeurs de base de la marque. Cliquez sur un nom pour copier sa variable CSS.</p>
+      <PageHeader index={index} title="Tokens">
+        <p>The base values of the brand. Click a name to copy its CSS variable.</p>
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
           {system.downloads.tokens.map((file) => (
             <Download key={file} url={`systems/${system.slug}/downloads/${file}`} className="text-link underline">{file}</Download>
@@ -41,7 +41,7 @@ export function TokensPage({ system }: { system: System }) {
                   <li key={token.name} className="grid gap-x-8 gap-y-1 border-b border-line py-2.5 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
                     <CopyButton text={`var(${token.name})`} label={token.name.replace('--', '')} className="min-h-6 text-left font-mono text-[13px] break-words hover:text-link" />
                     <span className="text-sm">
-                      <span className="font-mono text-[13px]">{token.value}{token.desktop && ` sur mobile, ${token.desktop} sur ordinateur`}</span>
+                      <span className="font-mono text-[13px]">{token.value}{token.desktop && ` on mobile, ${token.desktop} on desktop`}</span>
                       {token.note && <span className="block text-[13px] text-muted">{token.note}</span>}
                     </span>
                   </li>
