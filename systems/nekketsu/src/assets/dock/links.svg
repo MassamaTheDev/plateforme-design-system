@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="69" viewBox="0 0 68 69" fill="none">
+<g id="03 UI Components">
+<g id="content">
+<g id="Navigation">
+<g id="specimens">
+<g id="nav / mac dock">
+<g id="module/nav/dock">
+<g id="breakpoint=desktop, mode=light, size=big" data-figma-bg-blur-radius="50">
+<g id="bloc/nav/dock-item" filter="url(#filter1_dd_4648_18605)">
+<g id="Container">
+<g id="atoms/app-icon/apple">
+<rect x="4" y="3.09497" width="60" height="60" rx="10" fill="white" />
+<circle id="Ellipse 32" cx="34" cy="33.095" r="26.25" fill="url(#paint0_linear_4648_18605)" />
+<g id="Group 17">
+<rect id="Rectangle" x="33.6484" y="8.71997" width="0.703125" height="4.45312" fill="white" />
+<rect id="Rectangle_2" x="33.6484" y="53.0168" width="0.703125" height="4.45312" fill="white" />
+</g>
+<g id="Group 66">
+<rect id="Rectangle_3" x="29.4199" y="9.15137" width="0.703125" height="4.45312" transform="rotate(-10 29.4199 9.15137)" fill="white" />
+<rect id="Rectangle_4" x="37.1133" y="52.7753" width="0.703125" height="4.45312" transform="rotate(-10 37.1133 52.7753)" fill="white" />
+</g>
+<g id="Group 67">
+<rect id="Rectangle_5" x="25.332" y="10.3102" width="0.703125" height="4.45312" transform="rotate(-20 25.332 10.3102)" fill="white" />
+<rect id="Rectangle_6" x="40.4824" y="51.9357" width="0.703125" height="4.45312" transform="rotate(-20 40.4824 51.9357)" fill="white" />
+</g>
+<g id="Group 75">
+<rect id="Rectangle_7" width="0.703125" height="4.45312" transform="matrix(0.939693 0.34202 0.34202 -0.939693 25.332 55.8798)" fill="white" />
+<rect id="Rectangle_8" width="0.703125" height="4.45312" transform="matrix(0.939693 0.34202 0.34202 -0.939693 40.4824 14.2543)" fill="white" />
+</g>
+<g id="Group 82">
+<rect id="Rectangle_9" width="0.703125" height="4.45312" transform="matrix(0.984808 0.173648 0.173648 -0.984808 29.4199 57.0386)" fill="white" />
+<rect id="Rectangle_10" width="0.703125" height="4.45312" transform="matrix(0.984808 0.173648 0.173648 -0.984808 37.1133 13.4147)" fill="white" />
+</g>
+<g id="Group 68">
+<rect id="Rectangle_11" x="21.5078" y="12.1614" width="0.703125" height="4.45312" transform="rotate(-30 21.5078 12.1614)" fill="white" />
+<rect id="Rectangle_12" x="43.6562" y="50.5236" width="0.703125" height="4.45312" transform="rotate(-30 43.6562 50.5236)" fill="white" />
+</g>
+<g id="Group 76">
+<rect id="Rectangle_13" width="0.703125" height="4.45312" transform="matrix(0.866025 0.5 0.5 -0.866025 21.5078 54.0286)" fill="white" />
+<rect id="Rectangle_14" width="0.703125" height="4.45312" transform="matrix(0.866025 0.5 0.5 -0.866025 43.6562 15.6664)" fill="white" />
+</g>
+<g id="Group 69">
+<rect id="Rectangle_15" x="18.0625" y="14.6484" width="0.703125" height="4.45312" transform="rotate(-40 18.0625 14.6484)" fill="white" />
+<rect id="Rectangle_16" x="46.5371" y="48.5818" width="0.703125" height="4.45312" transform="rotate(-40 46.5371 48.5818)" fill="white" />
+</g>
+<g id="Group 77">
+<rect id="Rectangle_17" width="0.703125" height="4.45312" transform="matrix(0.766044 0.642788 0.642788 -0.766044 18.0625 51.5415)" fill="white" />
+<rect id="Rectangle_18" width="0.703125" height="4.45312" transform="matrix(0.766044 0.642788 0.642788 -0.766044 46.5371 17.6082)" fill="white" />
+</g>
+<g id="Group 70">
+<rect id="Rectangle_19" x="15.1016" y="17.6963" width="0.703125" height="4.45312" transform="rotate(-50 15.1016 17.6963)" fill="white" />
+<rect id="Rectangle_20" x="49.0352" y="46.1698" width="0.703125" height="4.45312" transform="rotate(-50 49.0352 46.1698)" fill="white" />
+</g>
+<g id="Group 78">
+<rect id="Rectangle_21" width="0.703125" height="4.45312" transform="matrix(0.642788 0.766044 0.766044 -0.642788 15.1016 48.4937)" fill="white" />
+<rect id="Rectangle_22" width="0.703125" height="4.45312" transform="matrix(0.642788 0.766044 0.766044 -0.642788 49.0352 20.0201)" fill="white" />
+</g>
+<g id="Group 71">
+<rect id="Rectangle_23" x="12.7148" y="21.2119" width="0.703125" height="4.45312" transform="rotate(-60 12.7148 21.2119)" fill="white" />
+<rect id="Rectangle_24" x="51.0781" y="43.3604" width="0.703125" height="4.45312" transform="rotate(-60 51.0781 43.3604)" fill="white" />
+</g>
+<g id="Group 79">
+<rect id="Rectangle_25" width="0.703125" height="4.45312" transform="matrix(0.5 0.866025 0.866025 -0.5 12.7148 44.978)" fill="white" />
+<rect id="Rectangle_26" width="0.703125" height="4.45312" transform="matrix(0.5 0.866025 0.866025 -0.5 51.0781 22.8296)" fill="white" />
+</g>
+<g id="Group 72">
+<rect id="Rectangle_27" x="10.9746" y="25.0886" width="0.703125" height="4.45312" transform="rotate(-70 10.9746 25.0886)" fill="white" />
+<rect id="Rectangle_28" x="52.5996" y="40.239" width="0.703125" height="4.45312" transform="rotate(-70 52.5996 40.239)" fill="white" />
+</g>
+<g id="Group 80">
+<rect id="Rectangle_29" width="0.703125" height="4.45312" transform="matrix(0.34202 0.939693 0.939693 -0.34202 10.9746 41.1013)" fill="white" />
+<rect id="Rectangle_30" width="0.703125" height="4.45312" transform="matrix(0.34202 0.939693 0.939693 -0.34202 52.5996 25.9509)" fill="white" />
+</g>
+<g id="Group 73">
+<rect id="Rectangle_31" x="9.93359" y="29.2085" width="0.703125" height="4.45312" transform="rotate(-80 9.93359 29.2085)" fill="white" />
+<rect id="Rectangle_32" x="53.5566" y="36.9006" width="0.703125" height="4.45312" transform="rotate(-80 53.5566 36.9006)" fill="white" />
+</g>
+<g id="Group 81">
+<rect id="Rectangle_33" width="0.703125" height="4.45312" transform="matrix(0.173648 0.984808 0.984808 -0.173648 9.93359 36.9814)" fill="white" />
+<rect id="Rectangle_34" width="0.703125" height="4.45312" transform="matrix(0.173648 0.984808 0.984808 -0.173648 53.5566 29.2893)" fill="white" />
+</g>
+<g id="Group 74">
+<rect id="Rectangle_35" x="9.625" y="32.7434" width="4.45312" height="0.703125" fill="white" />
+<rect id="Rectangle_36" x="53.9219" y="32.7434" width="4.45312" height="0.703125" fill="white" />
+</g>
+<g id="Group 36">
+<rect id="Rectangle_37" x="31.5254" y="8.84338" width="0.703125" height="2.8125" transform="rotate(-5 31.5254 8.84338)" fill="white" />
+<rect id="Rectangle_38" x="35.5293" y="54.6061" width="0.703125" height="2.8125" transform="rotate(-5 35.5293 54.6061)" fill="white" />
+</g>
+<g id="Group 55">
+<rect id="Rectangle_39" x="35.7734" y="8.7821" width="0.703125" height="2.8125" transform="rotate(5 35.7734 8.7821)" fill="white" />
+<rect id="Rectangle_40" x="31.7695" y="54.5448" width="0.703125" height="2.8125" transform="rotate(5 31.7695 54.5448)" fill="white" />
+</g>
+<g id="Group 37">
+<rect id="Rectangle_41" x="27.3516" y="9.6416" width="0.703125" height="2.8125" transform="rotate(-15 27.3516 9.6416)" fill="white" />
+<rect id="Rectangle_42" x="39.2422" y="54.0138" width="0.703125" height="2.8125" transform="rotate(-15 39.2422 54.0138)" fill="white" />
+</g>
+<g id="Group 46">
+<rect id="Rectangle_43" width="0.703125" height="2.8125" transform="matrix(0.965926 0.258819 0.258819 -0.965926 27.3516 56.5483)" fill="white" />
+<rect id="Rectangle_44" width="0.703125" height="2.8125" transform="matrix(0.965926 0.258819 0.258819 -0.965926 39.2422 12.1761)" fill="white" />
+</g>
+<g id="Group 38">
+<rect id="Rectangle_45" x="23.3809" y="11.1523" width="0.703125" height="2.8125" transform="rotate(-25 23.3809 11.1523)" fill="white" />
+<rect id="Rectangle_46" x="42.7949" y="52.7858" width="0.703125" height="2.8125" transform="rotate(-25 42.7949 52.7858)" fill="white" />
+</g>
+<g id="Group 47">
+<rect id="Rectangle_47" width="0.703125" height="2.8125" transform="matrix(0.906308 0.422618 0.422618 -0.906308 23.3809 55.0376)" fill="white" />
+<rect id="Rectangle_48" width="0.703125" height="2.8125" transform="matrix(0.906308 0.422618 0.422618 -0.906308 42.7949 13.4042)" fill="white" />
+</g>
+<g id="Group 39">
+<rect id="Rectangle_49" x="19.7305" y="13.3298" width="0.703125" height="2.8125" transform="rotate(-35 19.7305 13.3298)" fill="white" />
+<rect id="Rectangle_50" x="46.0801" y="50.9596" width="0.703125" height="2.8125" transform="rotate(-35 46.0801 50.9596)" fill="white" />
+</g>
+<g id="Group 48">
+<rect id="Rectangle_51" width="0.703125" height="2.8125" transform="matrix(0.819152 0.573576 0.573576 -0.819152 19.7305 52.8601)" fill="white" />
+<rect id="Rectangle_52" width="0.703125" height="2.8125" transform="matrix(0.819152 0.573576 0.573576 -0.819152 46.0801 15.2303)" fill="white" />
+</g>
+<g id="Group 40">
+<rect id="Rectangle_53" x="16.5156" y="16.1079" width="0.703125" height="2.8125" transform="rotate(-45 16.5156 16.1079)" fill="white" />
+<rect id="Rectangle_54" x="48.998" y="48.5906" width="0.703125" height="2.8125" transform="rotate(-45 48.998 48.5906)" fill="white" />
+</g>
+<g id="Group 41">
+<rect id="Rectangle_55" x="13.832" y="19.402" width="0.703125" height="2.8125" transform="rotate(-55 13.832 19.402)" fill="white" />
+<rect id="Rectangle_56" x="51.4629" y="45.7507" width="0.703125" height="2.8125" transform="rotate(-55 51.4629 45.7507)" fill="white" />
+</g>
+<g id="Group 50">
+<rect id="Rectangle_57" width="0.703125" height="2.8125" transform="matrix(0.573576 0.819152 0.819152 -0.573576 13.832 46.788)" fill="white" />
+<rect id="Rectangle_58" width="0.703125" height="2.8125" transform="matrix(0.573576 0.819152 0.819152 -0.573576 51.4629 20.4392)" fill="white" />
+</g>
+<g id="Group 42">
+<rect id="Rectangle_59" x="11.7598" y="23.1123" width="0.703125" height="2.8125" transform="rotate(-65 11.7598 23.1123)" fill="white" />
+<rect id="Rectangle_60" x="53.3926" y="42.5262" width="0.703125" height="2.8125" transform="rotate(-65 53.3926 42.5262)" fill="white" />
+</g>
+<g id="Group 51">
+<rect id="Rectangle_61" width="0.703125" height="2.8125" transform="matrix(0.422618 0.906308 0.906308 -0.422618 11.7598 43.0776)" fill="white" />
+<rect id="Rectangle_62" width="0.703125" height="2.8125" transform="matrix(0.422618 0.906308 0.906308 -0.422618 53.3926 23.6637)" fill="white" />
+</g>
+<g id="Group 43">
+<rect id="Rectangle_63" x="10.3652" y="27.1259" width="0.703125" height="2.8125" transform="rotate(-75 10.3652 27.1259)" fill="white" />
+<rect id="Rectangle_64" x="54.7383" y="39.0154" width="0.703125" height="2.8125" transform="rotate(-75 54.7383 39.0154)" fill="white" />
+</g>
+<g id="Group 52">
+<rect id="Rectangle_65" width="0.703125" height="2.8125" transform="matrix(0.258819 0.965926 0.965926 -0.258819 10.3652 39.0641)" fill="white" />
+<rect id="Rectangle_66" width="0.703125" height="2.8125" transform="matrix(0.258819 0.965926 0.965926 -0.258819 54.7383 27.1746)" fill="white" />
+</g>
+<g id="Group 44">
+<rect id="Rectangle_67" x="9.6875" y="31.3208" width="0.703125" height="2.8125" transform="rotate(-85 9.6875 31.3208)" fill="white" />
+<rect id="Rectangle_68" x="55.4492" y="35.3245" width="0.703125" height="2.8125" transform="rotate(-85 55.4492 35.3245)" fill="white" />
+</g>
+<g id="Group 53">
+<rect id="Rectangle_69" width="0.703125" height="2.8125" transform="matrix(0.0871557 0.996195 0.996195 -0.0871557 9.6875 34.8694)" fill="white" />
+<rect id="Rectangle_70" width="0.703125" height="2.8125" transform="matrix(0.0871557 0.996195 0.996195 -0.0871557 55.4512 30.8657)" fill="white" />
+</g>
+<g id="Group 45">
+<rect id="Rectangle_71" x="9.74805" y="35.5696" width="0.703125" height="2.8125" transform="rotate(-95 9.74805 35.5696)" fill="white" />
+<rect id="Rectangle_72" x="55.5117" y="31.5659" width="0.703125" height="2.8125" transform="rotate(-95 55.5117 31.5659)" fill="white" />
+</g>
+<g id="Group 54">
+<rect id="Rectangle_73" width="0.703125" height="2.8125" transform="matrix(-0.0871557 0.996195 0.996195 0.0871557 9.74805 30.6204)" fill="white" />
+<rect id="Rectangle_74" width="0.703125" height="2.8125" transform="matrix(-0.0871557 0.996195 0.996195 0.0871557 55.5117 34.624)" fill="white" />
+</g>
+<g id="Group 65" filter="url(#filter2_d_4648_18605)">
+<path id="Rectangle_75" d="M51.2354 15.8592L35.657 34.7522L32.3424 31.4376L51.2354 15.8592Z" fill="#FE3C30" />
+<path id="Rectangle_76" d="M16.7647 50.3307L35.6577 34.7523L32.3431 31.4377L16.7647 50.3307Z" fill="white" />
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_4648_18605_clip_path" transform="translate(480.5 56.905)"><rect x="-430.5" y="-6.90503" width="574.5" height="80" rx="20" />
+</clipPath><filter id="filter1_dd_4648_18605" x="0" y="0" width="68" height="68.095" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="1" />
+<feGaussianBlur stdDeviation="2" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 0 0.0509804 0 0 0 0.05 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4648_18605" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="1" />
+<feGaussianBlur stdDeviation="2" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 0 0.0509804 0 0 0 0.1 0" />
+<feBlend mode="normal" in2="effect1_dropShadow_4648_18605" result="effect2_dropShadow_4648_18605" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_4648_18605" result="shape" />
+</filter>
+<filter id="filter2_d_4648_18605" x="15.8281" y="15.8591" width="36.3457" height="36.3466" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="0.9375" />
+<feGaussianBlur stdDeviation="0.46875" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4648_18605" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4648_18605" result="shape" />
+</filter>
+<linearGradient id="paint0_linear_4648_18605" x1="34" y1="6.92574" x2="34" y2="59.2642" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1BC9FA" />
+<stop offset="0.760051" stop-color="#1F70F0" />
+</linearGradient>
+</defs>
+</svg>

@@ -5,7 +5,240 @@
  "figma": "https://www.figma.com/design/Z6tc8UkyGjJJdo1auRlL2k/NEKKETSU---MY-KIT",
  "tokens": "tokens/tokens.json",
  "tokensCss": "tokens/tokens.css",
- "components": [],
+ "components": [
+  {
+   "name": "Button",
+   "level": "Atoms",
+   "node": "4743:19922",
+   "notes": [
+    "primary: send, see the CV. soft: cancel, empty the trash. action: “Look it up”. light: “View large”. outline: card buttons of the simple version.",
+    "Keep one primary button per window."
+   ]
+  },
+  {
+   "name": "Chip",
+   "level": "Atoms",
+   "node": "4743:19814",
+   "notes": [
+    "pill and icon: simple version. filter: Applications. project type: the yellow badge of a project. caption: a name laid over a visual.",
+    "Don't use a chip as a button."
+   ]
+  },
+  {
+   "name": "LanguageToggle",
+   "level": "Atoms",
+   "node": "4743:19828",
+   "notes": [
+    "Language choice, in the menu bar."
+   ]
+  },
+  {
+   "name": "ThemeToggle",
+   "level": "Atoms",
+   "node": "4743:19839",
+   "notes": [
+    "Dark and light switch."
+   ]
+  },
+  {
+   "name": "Switch",
+   "level": "Atoms",
+   "node": "4743:19729"
+  },
+  {
+   "name": "Checkbox",
+   "level": "Atoms",
+   "node": "4743:19709"
+  },
+  {
+   "name": "CheckboxPill",
+   "level": "Atoms",
+   "node": "4743:19721"
+  },
+  {
+   "name": "Radio",
+   "level": "Atoms",
+   "node": "4743:19725"
+  },
+  {
+   "name": "WindowControls",
+   "level": "Atoms",
+   "node": "4743:19530",
+   "notes": [
+    "Hover the group to reveal the close, minimize and maximize symbols."
+   ]
+  },
+  {
+   "name": "MenuItem",
+   "level": "Atoms",
+   "node": "4743:19554",
+   "notes": [
+    "A row of the dropdown menus."
+   ]
+  },
+  {
+   "name": "DockItem",
+   "level": "Blocs",
+   "node": "4743:18294",
+   "notes": [
+    "Hover or focus shows the app name above the icon."
+   ]
+  },
+  {
+   "name": "MenuBar",
+   "level": "Blocs",
+   "node": "4743:19022",
+   "notes": [
+    "The bar of the site. Secondary menus hide on narrow screens."
+   ],
+   "wide": true
+  },
+  {
+   "name": "DropdownMenu",
+   "level": "Blocs",
+   "node": "4743:19545",
+   "notes": [
+    "Dropdown of the menu bar."
+   ]
+  },
+  {
+   "name": "WindowBar",
+   "level": "Blocs",
+   "node": "4743:19475",
+   "notes": [
+    "site: two buttons, centred title. deck: the presentation version."
+   ]
+  },
+  {
+   "name": "Dock",
+   "level": "Modules",
+   "node": "4743:19273",
+   "notes": [
+    "The launcher at the bottom of the desk."
+   ],
+   "wide": true
+  },
+  {
+   "name": "Glyph",
+   "level": "Atoms",
+   "node": "4743:12402",
+   "notes": [
+    "Line icons painted with the text color."
+   ]
+  },
+  {
+   "name": "PostIt",
+   "level": "Blocs",
+   "node": "4743:18962",
+   "notes": [
+    "Paper object: same color in both modes."
+   ]
+  },
+  {
+   "name": "Notification",
+   "level": "Blocs",
+   "node": "4743:18479",
+   "notes": [
+    "Site version. Hover, tap or focus slides it to show the action."
+   ]
+  },
+  {
+   "name": "NotificationStack",
+   "level": "Blocs",
+   "node": "4743:18448",
+   "notes": [
+    "Closed stack with a counter; click to open."
+   ]
+  },
+  {
+   "name": "OpenToWork",
+   "level": "Blocs",
+   "node": "4743:18923",
+   "notes": [
+    "Desk widget: opens on hover, tap or focus."
+   ]
+  },
+  {
+   "name": "ProjectItem",
+   "level": "Blocs",
+   "node": "4743:18272",
+   "notes": [
+    "Rest, hover, selected."
+   ]
+  },
+  {
+   "name": "ProjectFolder",
+   "level": "Blocs",
+   "node": "4743:18410",
+   "notes": [
+    "The folder opens on hover."
+   ]
+  },
+  {
+   "name": "SimpleCard",
+   "level": "Blocs",
+   "node": "4743:18512",
+   "notes": [
+    "Card shell of the simple version."
+   ]
+  },
+  {
+   "name": "CardRow",
+   "level": "Blocs",
+   "node": "4743:18626",
+   "notes": [
+    "Row inside a card."
+   ]
+  },
+  {
+   "name": "Fact",
+   "level": "Blocs",
+   "node": "4743:19018",
+   "notes": [
+    "Key figure of the About page."
+   ]
+  },
+  {
+   "name": "Experience",
+   "level": "Blocs",
+   "node": "4743:19000",
+   "notes": [
+    "Drawn for dark mode."
+   ]
+  },
+  {
+   "name": "Note",
+   "level": "Blocs",
+   "node": "4743:18031",
+   "notes": [
+    "Line of the notes list."
+   ]
+  },
+  {
+   "name": "NoteItem",
+   "level": "Blocs",
+   "node": "4743:18311",
+   "notes": [
+    "Presentation version, always light."
+   ]
+  },
+  {
+   "name": "SafariLink",
+   "level": "Blocs",
+   "node": "4743:18056",
+   "notes": [
+    "External link."
+   ]
+  },
+  {
+   "name": "Window",
+   "level": "Modules",
+   "node": "4747:27418",
+   "notes": [
+    "Window shell: two controls, centred title, glass, radius 22."
+   ]
+  }
+ ],
  "guide": [
   {
    "group": "Introduction",
@@ -818,42 +1051,10 @@
    "blocks": [
     {
      "type": "figure",
-     "title": "Buttons",
-     "note": "Primary, soft, action, light and outline.",
-     "images": [
-      "buttons-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Chips",
-     "note": "Tags, filters, project type and caption.",
-     "images": [
-      "chips-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Toggles",
-     "note": "Language, theme, switch and choice.",
-     "images": [
-      "toggles-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
      "title": "Call to Action",
      "note": "For the large links of the site.",
      "images": [
       "cta-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Window Controls",
-     "note": "Close, minimize, enlarge.",
-     "images": [
-      "controls-1.jpg"
      ]
     },
     {
@@ -904,42 +1105,10 @@
     },
     {
      "type": "figure",
-     "title": "Menu",
-     "note": "Opens under the menu bar.",
-     "images": [
-      "menu-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Notification",
-     "note": "Closed stack, then open.",
-     "images": [
-      "notification-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
      "title": "Status and Player",
      "note": "Bottom left and bottom right of the desk.",
      "images": [
       "status-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Projects",
-     "note": "A folder or a project on the desk.",
-     "images": [
-      "projects-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Post-it",
-     "note": "Paper objects keep the same color in both modes.",
-     "images": [
-      "postit-1.jpg"
      ]
     },
     {
@@ -974,14 +1143,6 @@
    "blocks": [
     {
      "type": "figure",
-     "title": "Window Shell",
-     "note": "Title in the center, two controls, glass, radius 22.",
-     "images": [
-      "window-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
      "title": "Project",
      "note": "The gallery on the left, the story on the right.",
      "images": [
@@ -1004,14 +1165,6 @@
      "note": "The only window that takes the full page.",
      "images": [
       "about-1.jpg"
-     ]
-    },
-    {
-     "type": "figure",
-     "title": "Cards",
-     "note": "The simple version, one card per subject.",
-     "images": [
-      "cards-1.jpg"
      ]
     },
     {
@@ -1045,15 +1198,6 @@
    "lead": "Eight apps, always at the bottom. It is the main navigation of the desk.",
    "blocks": [
     {
-     "type": "figure",
-     "title": "Overview",
-     "note": "Medium on desktop, small on mobile.",
-     "images": [
-      "dock-1.jpg",
-      "dock-2.jpg"
-     ]
-    },
-    {
      "type": "usage",
      "title": "Usage Guidelines",
      "note": "Two things to do, two to avoid.",
@@ -1083,15 +1227,6 @@
    "title": "Menu Bar",
    "lead": "28 px at the top. It keeps two exits in sight: the simple version and the contact.",
    "blocks": [
-    {
-     "type": "figure",
-     "title": "Overview",
-     "note": "Desktop, then mobile.",
-     "images": [
-      "menubar-1.jpg",
-      "menubar-2.jpg"
-     ]
-    },
     {
      "type": "usage",
      "title": "Usage Guidelines",
@@ -1172,5 +1307,7 @@
     }
    ]
   }
- ]
+ ],
+ "previewCss": "docs/docs.css",
+ "examples": "docs/examples"
 }

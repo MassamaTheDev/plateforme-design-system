@@ -1,0 +1,46 @@
+@import 'tailwindcss' source('../');
+@import '@fontsource-variable/inter';
+@import '../../tokens/tokens.css';
+
+@custom-variant light (&:where([data-theme='light'] *));
+
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+}
+
+/* Les tokens sont sombres par défaut : data-theme="light" passe aux valeurs claires. */
+[data-theme='light'] {
+  --color-fg: var(--color-fg-light);
+  --color-fg-soft: var(--color-fg-soft-light);
+  --color-solid: var(--color-solid-light);
+  --color-link: var(--color-link-light);
+  --color-ink: var(--color-ink-light);
+  --color-ink-soft: var(--color-ink-soft-light);
+  --color-line: var(--color-line-light);
+  --color-divider: var(--color-divider-light);
+  --color-card-edge: var(--color-card-edge-light);
+  --color-glass-edge: var(--color-glass-edge-light);
+  --color-card: var(--color-card-light);
+  --color-chip: var(--color-chip-light);
+  --color-tint-1: var(--color-tint-1-light);
+  --color-tint-2: var(--color-tint-2-light);
+  --color-sheet: var(--color-sheet-light);
+  --color-menu: var(--color-menu-light);
+  --color-bar: var(--color-bar-light);
+  --color-window: var(--color-window-light);
+  --color-black: var(--color-black-light);
+  --color-glass-window: var(--color-glass-window-light);
+  --color-glass-thin: var(--color-glass-thin-light);
+  --color-glass-page: var(--color-glass-page-light);
+  --color-notification: var(--color-notification-light);
+  --color-notification-back: var(--color-notification-back-light);
+  --color-scrim-strong: var(--color-scrim-strong-light);
+  --color-action: var(--color-action-light);
+  --color-sun: var(--color-sun-light);
+  --color-note: var(--color-note-light);
+  --color-tint-blue: var(--color-tint-blue-light);
+  --color-online: var(--color-online-light);
+  --color-minimize: var(--color-minimize-light);
+  --color-close: var(--color-close-light);
+  --color-pin: var(--color-pin-light);
+}
